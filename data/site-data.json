@@ -1,0 +1,147 @@
+{
+  "hero": {
+    "headline": "Where Love Becomes Art.",
+    "subtitle": "Editorial Photography & 4K Cinema for 1-Day, 2-Day & 3-Day Celebrations"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/shootsbysaqib/",
+    "facebook": "https://www.facebook.com/shootsbysaqib/"
+  },
+  "couples": [
+    {
+      "id": "usama-fatima",
+      "tab": "Usama & Fatima",
+      "title": "Usama & Fatima",
+      "photos": [
+        {
+          "image": "Usama1.jpeg",
+          "caption": "Usama1.jpeg"
+        },
+        {
+          "image": "Usama2.jpeg",
+          "caption": "Usama2.jpeg"
+        },
+        {
+          "image": "Usama3.jpeg",
+          "caption": "Usama3.jpeg"
+        },
+        {
+          "image": "Usama4.jpeg",
+          "caption": "Usama4.jpeg"
+        },
+        {
+          "image": "Usama5.jpeg",
+          "caption": "Usama5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "fasih-malaika",
+      "tab": "Fasih & Malaika",
+      "title": "Fasih & Malaika",
+      "photos": [
+        {
+          "image": "Fasih1.jpeg",
+          "caption": "Fasih1.jpeg"
+        },
+        {
+          "image": "Fasih2.jpeg",
+          "caption": "Fasih2.jpeg"
+        },
+        {
+          "image": "Fasih3.jpeg",
+          "caption": "Fasih3.jpeg"
+        },
+        {
+          "image": "Fasih4.jpeg",
+          "caption": "Fasih4.jpeg"
+        },
+        {
+          "image": "Fasih5.jpeg",
+          "caption": "Fasih5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "ayesha-taha",
+      "tab": "Ayesha & Taha",
+      "title": "Ayesha & Taha",
+      "photos": [
+        {
+          "image": "taha1.jpeg",
+          "caption": "taha1.jpeg"
+        },
+        {
+          "image": "taha2.jpeg",
+          "caption": "taha2.jpeg"
+        },
+        {
+          "image": "taha3.jpeg",
+          "caption": "taha3.jpeg"
+        },
+        {
+          "image": "taha4.jpeg",
+          "caption": "taha4.jpeg"
+        },
+        {
+          "image": "taha5.jpeg",
+          "caption": "taha5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "zohaib-aliza",
+      "tab": "Zohaib & Aliza",
+      "title": "Zohaib & Aliza",
+      "photos": [
+        {
+          "image": "zohaib1.jpeg",
+          "caption": "zohaib1.jpeg"
+        },
+        {
+          "image": "zohaib2.jpeg",
+          "caption": "zohaib2.jpeg"
+        },
+        {
+          "image": "zohaib3.jpeg",
+          "caption": "zohaib3.jpeg"
+        },
+        {
+          "image": "zohaib4.jpeg",
+          "caption": "zohaib4.jpeg"
+        },
+        {
+          "image": "zohaib5.jpeg",
+          "caption": "zohaib5.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "hadi-maryam",
+      "tab": "Hadi & Maryam",
+      "title": "Hadi & Maryam",
+      "photos": [
+        {
+          "image": "hadi1.jpeg",
+          "caption": "hadi1.jpeg"
+        },
+        {
+          "image": "hadi2.jpeg",
+          "caption": "hadi2.jpeg"
+        },
+        {
+          "image": "hadi3.jpeg",
+          "caption": "hadi3.jpeg"
+        },
+        {
+          "image": "hadi4.jpeg",
+          "caption": "hadi4.jpeg"
+        },
+        {
+          "image": "hadi5.jpeg",
+          "caption": "hadi5.jpeg"
+        }
+      ]
+    }
+  ]
+}
