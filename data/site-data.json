@@ -15,11 +15,20 @@
       "photos": [
         {
           "image": "images/uploads/usama1.jpeg",
-          "caption": "Usama1.jpeg"
+          "caption": ""
         },
         {
-          "image": "images/uploads/usama3.jpeg",
-          "caption": "Usama2.jpeg"
+          "image": "images/uploads/usama2.jpeg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/usama3.jpeg"
+        },
+        {
+          "image": "images/uploads/usama4.jpeg"
+        },
+        {
+          "image": "images/uploads/usama5.jpeg"
         }
       ]
     },
