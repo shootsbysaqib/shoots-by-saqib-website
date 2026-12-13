@@ -14,24 +14,12 @@
       "title": "Usama & Fatima",
       "photos": [
         {
-          "image": "Usama1.jpeg",
+          "image": "images/uploads/usama1.jpeg",
           "caption": "Usama1.jpeg"
         },
         {
-          "image": "Usama2.jpeg",
+          "image": "images/uploads/usama3.jpeg",
           "caption": "Usama2.jpeg"
-        },
-        {
-          "image": "Usama3.jpeg",
-          "caption": "Usama3.jpeg"
-        },
-        {
-          "image": "Usama4.jpeg",
-          "caption": "Usama4.jpeg"
-        },
-        {
-          "image": "Usama5.jpeg",
-          "caption": "Usama5.jpeg"
         }
       ]
     },
