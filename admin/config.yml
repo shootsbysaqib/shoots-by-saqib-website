@@ -40,3 +40,4 @@ collections:
                 fields:
                   - { label: "Upload Photo", name: "image", widget: "image" }
                   - { label: "Caption / Label", name: "caption", widget: "string", required: false }
+  
