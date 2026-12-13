@@ -31,12 +31,12 @@ collections:
             name: "couples"
             widget: "list"
             summary: "{{fields.title}} ({{fields.photos.length}} photos)"
-           fields:
-          - { label: "Couple Title", name: "title", widget: "string" }
-          - { label: "Tab Label", name: "tab", widget: "string" }
-          - label: "Photos"
-            name: "photos"
-            widget: "list"
             fields:
-              - { label: "Upload Photo", name: "image", widget: "image" }
-              - { label: "Caption / Label", name: "caption", widget: "string", required: false }
+              - { label: "Couple Title", name: "title", widget: "string" }
+              - { label: "Tab Label", name: "tab", widget: "string" }
+              - label: "Photos"
+                name: "photos"
+                widget: "list"
+                fields:
+                  - { label: "Upload Photo", name: "image", widget: "image" }
+                  - { label: "Caption / Label", name: "caption", widget: "string", required: false }
