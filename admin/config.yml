@@ -1,9 +1,10 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: shootsbysaqib/shoots-by-saqib-website
   branch: main
 
 media_folder: "images/uploads"
-public_folder: "images/uploads"
+public_folder: "/images/uploads"
 
 collections:
   - name: "site_content"
