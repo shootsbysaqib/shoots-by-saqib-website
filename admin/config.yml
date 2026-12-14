@@ -2,7 +2,7 @@ backend:
   name: github
   repo: shootsbysaqib/shoots-by-saqib-website
   branch: main
-  base_url: https://shootsbysaqib.com
+  base_url: https://shoots-by-saqib-website.pages.dev
   auth_endpoint: api/auth
 
 media_folder: "images/uploads"
