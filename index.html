@@ -813,8 +813,383 @@
       grid.innerHTML = plans.map(plan => {
         const waMsg = encodeURIComponent(`Assalam-o-Alaikum Saqib!
 
-I want to book the *${dayGroup.label} -${plan.tier}* (${albumTag}) at *${plan.price}* with the Free Outdoor Shoot offer (2026–2027). Please share date availability!`);
+I want to book the *${dayGroup.label} - ${plan.tier}* (${albumTag}) at *${plan.price}* with the Free Outdoor Shoot offer (2026–2027). Please share date availability!`);
         if (plan.featured) {
           return `
             <div class="bg-obsidian text-ivory border border-gold/50 p-8 sm:p-10 flex flex-col justify-between shadow-2xl relative">
-              <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gold text-obsidian text
+              <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gold text-obsidian text-[10px] font-bold tracking-[0.18em] uppercase px-4 py-1">Most Popular</span>
+              <div>
+                <p class="text-[10px] tracking-[0.22em] uppercase text-gold font-semibold mb-2">${dayGroup.label} &bull; ${albumTag}</p>
+                <h3 class="font-serif text-3xl font-medium text-white mb-2">${plan.tier}</h3>
+                <p class="font-serif text-4xl italic font-medium text-gold mb-6">${plan.price}</p>
+                <ul class="space-y-3 text-xs sm:text-sm text-white/90 border-t border-white/15 pt-6 mb-8">
+                  ${plan.items.map(item => `<li>&bull; ${item}</li>`).join('')}
+                </ul>
+              </div>
+              <a href="https://wa.me/923703288355?text=${waMsg}" target="_blank" rel="noopener"
+                 class="w-full block text-center py-4 bg-gold text-obsidian hover:bg-white text-[11px] tracking-[0.18em] uppercase font-semibold transition">
+                Book ${plan.tier} on WhatsApp
+              </a>
+            </div>
+          `;
+        }
+        return `
+          <div class="bg-linen/80 border border-taupe p-8 sm:p-10 flex flex-col justify-between">
+            <div>
+              <p class="text-[10px] tracking-[0.22em] uppercase text-goldDark font-semibold mb-2">${dayGroup.label} &bull; ${albumTag}</p>
+              <h3 class="font-serif text-3xl font-medium text-obsidian mb-2">${plan.tier}</h3>
+              <p class="font-serif text-4xl italic font-medium text-goldDark mb-6">${plan.price}</p>
+              <ul class="space-y-3 text-xs sm:text-sm text-charcoal border-t border-taupe pt-6 mb-8">
+                ${plan.items.map(item => `<li>&bull; ${item}</li>`).join('')}
+              </ul>
+            </div>
+            <a href="https://wa.me/923703288355?text=${waMsg}" target="_blank" rel="noopener"
+               class="w-full block text-center py-3.5 border border-obsidian text-obsidian hover:bg-obsidian hover:text-ivory text-[11px] tracking-[0.18em] uppercase font-semibold transition">
+              Book ${plan.tier} on WhatsApp
+            </a>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.day-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.day-tab').forEach(b => {
+          b.classList.remove('bg-obsidian', 'text-ivory');
+          b.classList.add('text-obsidian');
+        });
+        btn.classList.add('bg-obsidian', 'text-ivory');
+        btn.classList.remove('text-obsidian');
+        selectedDay = btn.getAttribute('data-day');
+        renderOfficialPackages();
+      });
+    });
+
+    function setAlbumMode(withAlb) {
+      includeAlbum = withAlb;
+      const btnWith = document.getElementById('btn-with-album');
+      const btnWithout = document.getElementById('btn-without-album');
+      if (withAlb) {
+        btnWith.className = 'px-4 py-1.5 text-[10px] tracking-[0.18em] uppercase font-semibold bg-gold text-obsidian transition';
+        btnWithout.className = 'px-4 py-1.5 text-[10px] tracking-[0.18em] uppercase font-medium text-charcoal hover:text-obsidian transition';
+      } else {
+        btnWithout.className = 'px-4 py-1.5 text-[10px] tracking-[0.18em] uppercase font-semibold bg-gold text-obsidian transition';
+        btnWith.className = 'px-4 py-1.5 text-[10px] tracking-[0.18em] uppercase font-medium text-charcoal hover:text-obsidian transition';
+      }
+      renderOfficialPackages();
+    }
+
+    renderOfficialPackages();
+
+    function updateExactEstimator() {
+      const d = document.getElementById('est-days').value;
+      const t = document.getElementById('est-tier').value;
+      const a = document.getElementById('est-album').value;
+      const tierIdx = t === 'basic' ? 0 : (t === 'standard' ? 1 : 2);
+      const plan = packagesCatalog[d][a][tierIdx];
+      document.getElementById('est-price').textContent = plan.price;
+      document.getElementById('est-deliverables').innerHTML = `<strong>Includes:</strong> ${plan.items.join(' &bull; ')}`;
+    }
+    updateExactEstimator();
+
+    function sendExactPackageWhatsApp() {
+      const d = document.getElementById('est-days').value;
+      const t = document.getElementById('est-tier').value;
+      const a = document.getElementById('est-album').value;
+      const tierIdx = t === 'basic' ? 0 : (t === 'standard' ? 1 : 2);
+      const dayLabel = packagesCatalog[d].label;
+      const plan = packagesCatalog[d][a][tierIdx];
+      const albLabel = a === 'with' ? 'With Digital Album' : 'Without Album';
+      const msg = encodeURIComponent(`Assalam-o-Alaikum Saqib!
+
+*Package Selection (shootsbysaqib.com)*
+• *Package:* ${dayLabel} - ${plan.tier}
+• *Option:* ${albLabel}
+• *Rate:* ${plan.price}
+• *Offer:* Free Outdoor Shoot (2026–2027)
+
+Please share availability for our wedding dates!`);
+      window.open(`https://wa.me/923703288355?text=${msg}`, '_blank');
+    }
+
+    const coupleFolders = [
+      { id: 'usama-fatima', tab: 'Usama & Fatima', title: 'Usama & Fatima', candidates: ['Usama1', 'Usama2', 'Usama3', 'Usama4', 'Usama5'] },
+      { id: 'fasih-malaika', tab: 'Fasih & Malaika', title: 'Fasih & Malaika', candidates: ['Fasih1', 'Fasih2', 'Fasih3', 'Fasih4', 'Fasih5'] },
+      { id: 'ayesha-taha', tab: 'Ayesha & Taha', title: 'Ayesha & Taha', candidates: ['taha1', 'taha2', 'taha3', 'taha4', 'taha5'] },
+      { id: 'zohaib-aliza', tab: 'Zohaib & Aliza', title: 'Zohaib & Aliza', candidates: ['zohaib1', 'zohaib2', 'zohaib3', 'zohaib4', 'zohaib5'] },
+      { id: 'hadi-maryam', tab: 'Hadi & Maryam', title: 'Hadi & Maryam', candidates: ['hadi1', 'hadi2', 'hadi3', 'hadi4', 'hadi5'] }
+    ];
+
+    const photoExts = ['jpeg', 'jpg', 'png', 'webp'];
+
+    let activeCoupleId = 'usama-fatima';
+    let currentFilteredList = [];
+    let currentLightboxIndex = 0;
+
+    function getActiveCouple() {
+      return coupleFolders.find(c => c.id === activeCoupleId) || coupleFolders[0];
+    }
+
+    function buildFlatPhotoUrl(baseName, ext) {
+      return `${encodeURI(baseName)}.${ext}`;
+    }
+
+    function handleFlatPhotoError(imgEl, baseName, extIndex) {
+      const nextIndex = extIndex + 1;
+      if (nextIndex < photoExts.length) {
+        const nextExt = photoExts[nextIndex];
+        imgEl.setAttribute('data-ext-index', String(nextIndex));
+        imgEl.src = buildFlatPhotoUrl(baseName, nextExt);
+        const cardEl = imgEl.closest('.editorial-card');
+        if (cardEl) {
+          cardEl.setAttribute('data-current-src', imgEl.src);
+          const statusEl = cardEl.querySelector('.slot-status');
+          if (statusEl) statusEl.textContent = `${baseName}.${nextExt}`;
+        }
+        return;
+      }
+
+      if (!imgEl.getAttribute('data-fallback-done')) {
+        imgEl.setAttribute('data-fallback-done', '1');
+        imgEl.src = 'SBS.jpg';
+        const cardEl = imgEl.closest('.editorial-card');
+        if (cardEl) {
+          cardEl.setAttribute('data-current-src', 'SBS.jpg');
+          const statusEl = cardEl.querySelector('.slot-status');
+          if (statusEl) statusEl.textContent = `Missing ${baseName}.jpeg in deploy`;
+        }
+      }
+    }
+
+    function renderCoupleGallery() {
+      const couple = getActiveCouple();
+      document.getElementById('active-couple-folder-path').textContent = 'Root Folder: SBS/';
+      document.getElementById('active-couple-title').textContent = couple.title;
+
+      const photosGrid = document.getElementById('couple-photos-grid');
+      photosGrid.innerHTML = '';
+
+      couple.candidates.forEach((baseName, idx) => {
+        const initialExt = photoExts[0];
+        const initialSrc = buildFlatPhotoUrl(baseName, initialExt);
+        const card = document.createElement('div');
+        card.className = 'editorial-card group cursor-pointer flex flex-col';
+        card.setAttribute('data-current-src', initialSrc);
+        card.onclick = () => {
+          const allCards = Array.from(photosGrid.querySelectorAll('.editorial-card'));
+          const lightboxItems = allCards.map((cEl, i) => ({
+            src: cEl.getAttribute('data-current-src') || 'SBS.jpg',
+            couple: couple.title,
+            label: `Picture ${i + 1} of ${allCards.length}`
+          }));
+          openLightboxByIndex(idx, lightboxItems);
+        };
+        card.innerHTML = `
+          <div class="relative overflow-hidden bg-taupe/30 aspect-[4/5] mb-3 shadow-sm">
+            <img src="${initialSrc}" alt="${couple.title} Picture ${idx + 1}" data-ext-index="0"
+                 onerror="handleFlatPhotoError(this, '${baseName}', parseInt(this.getAttribute('data-ext-index') || '0', 10));"
+                 class="w-full h-full object-cover editorial-img" />
+            <div class="absolute inset-0 bg-obsidian/0 group-hover:bg-obsidian/20 transition duration-500"></div>
+          </div>
+          <div class="text-center space-y-0.5">
+            <p class="text-[10px] tracking-[0.2em] uppercase text-goldDark font-semibold">${couple.title} &bull; Photo ${idx + 1}/5</p>
+            <p class="slot-status text-[11px] text-charcoal/75">${baseName}.${initialExt}</p>
+          </div>
+        `;
+        photosGrid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.couple-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.couple-tab').forEach(b => {
+          b.classList.remove('bg-obsidian', 'text-ivory');
+          b.classList.add('bg-ivory', 'text-charcoal');
+        });
+        btn.classList.remove('bg-ivory', 'text-charcoal');
+        btn.classList.add('bg-obsidian', 'text-ivory');
+        activeCoupleId = btn.getAttribute('data-couple');
+        renderCoupleGallery();
+      });
+    });
+
+    function openLightboxByIndex(idx, list) {
+      currentFilteredList = list;
+      currentLightboxIndex = idx;
+      updateLightbox();
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+
+    function updateLightbox() {
+      const item = currentFilteredList[currentLightboxIndex];
+      if (!item) return;
+      document.getElementById('lightbox-img').src = item.src;
+      document.getElementById('lightbox-caption').innerHTML = `${item.couple} &mdash; ${item.label} (${currentLightboxIndex + 1} / ${currentFilteredList.length})`;
+    }
+
+    function navigateLightbox(step) {
+      if (!currentFilteredList.length) return;
+      currentLightboxIndex = (currentLightboxIndex + step + currentFilteredList.length) % currentFilteredList.length;
+      updateLightbox();
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+    }
+
+    renderCoupleGallery();
+
+    document.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('lightbox');
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') navigateLightbox(1);
+      if (e.key === 'ArrowLeft') navigateLightbox(-1);
+    });
+
+    document.getElementById('whatsapp-quote-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const date = document.getElementById('eventDate').value;
+      const type = document.getElementById('eventType').value;
+      const area = document.getElementById('venueArea').value;
+
+      const message = `Assalam-o-Alaikum Saqib!%0A%0A*2026–2027 Wedding Inquiry (shootsbysaqib.com)*%0A• *Name:* ${encodeURIComponent(name)}%0A• *Event Date:* ${encodeURIComponent(date)}%0A• *Package:* ${encodeURIComponent(type)}%0A• *Venue/Area:* ${encodeURIComponent(area)}%0A• *Offer:* Free Outdoor Shoot%0A%0APlease share availability and details.`;
+      window.open(`https://wa.me/923703288355?text=${message}`, '_blank');
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    async function loadCmsData() {
+      try {
+        const res = await fetch('data/site-data.json?v=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+
+        if (data.hero) {
+          const heroTitle = document.querySelector('h1.font-serif');
+          const heroSub = heroTitle ? heroTitle.nextElementSibling : null;
+          if (heroTitle && data.hero.headline) heroTitle.textContent = data.hero.headline;
+          if (heroSub && data.hero.subtitle) heroSub.textContent = data.hero.subtitle;
+        }
+
+        if (data.social) {
+          if (data.social.instagram) {
+            document.querySelectorAll('a[href*="instagram.com"]').forEach(a => a.href = data.social.instagram);
+          }
+          if (data.social.facebook) {
+            document.querySelectorAll('a[href*="facebook.com"]').forEach(a => a.href = data.social.facebook);
+          }
+        }
+
+        if (data.packages) {
+          Object.assign(packagesCatalog, data.packages);
+          renderOfficialPackages();
+          updateExactEstimator();
+        }
+
+        if (Array.isArray(data.couples) && data.couples.length > 0) {
+          coupleFolders.length = 0;
+          data.couples.forEach(c => {
+            coupleFolders.push({
+              id: c.id || c.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+              tab: c.tab || c.title,
+              title: c.title,
+              photos: Array.isArray(c.photos) ? c.photos : [],
+              candidates: Array.isArray(c.candidates) ? c.candidates : []
+            });
+          });
+
+          const tabsContainer = document.getElementById('couple-folder-tabs');
+          if (tabsContainer) {
+            tabsContainer.innerHTML = coupleFolders.map((c, index) => `
+              <button type="button" data-couple="${c.id}" class="couple-tab ${index === 0 ? 'active bg-obsidian text-ivory' : 'bg-ivory text-charcoal border border-taupe hover:border-obsidian'} px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-medium transition">${c.tab}</button>
+            `).join('');
+
+            tabsContainer.querySelectorAll('.couple-tab').forEach(btn => {
+              btn.addEventListener('click', () => {
+                tabsContainer.querySelectorAll('.couple-tab').forEach(b => {
+                  b.classList.remove('bg-obsidian', 'text-ivory');
+                  b.classList.add('bg-ivory', 'text-charcoal');
+                });
+                btn.classList.remove('bg-ivory', 'text-charcoal');
+                btn.classList.add('bg-obsidian', 'text-ivory');
+                activeCoupleId = btn.getAttribute('data-couple');
+                renderCoupleGallery();
+              });
+            });
+          }
+
+          activeCoupleId = coupleFolders[0].id;
+          renderCoupleGallery();
+        }
+      } catch (err) {
+        // Fallback silently to built-in SBS folder files
+      }
+    }
+
+    const _origRenderCoupleGallery = renderCoupleGallery;
+    renderCoupleGallery = function() {
+      const couple = getActiveCouple();
+      if (couple && Array.isArray(couple.photos) && couple.photos.length > 0) {
+        document.getElementById('active-couple-folder-path').textContent = 'Gallery Collection';
+        document.getElementById('active-couple-title').textContent = couple.title;
+        const subEl = document.getElementById('active-couple-sub');
+        if (subEl) subEl.textContent = `${couple.photos.length} Couple Photos`;
+
+        const photosGrid = document.getElementById('couple-photos-grid');
+        photosGrid.innerHTML = '';
+
+        couple.photos.forEach((photoEntry, idx) => {
+          const src = typeof photoEntry === 'string' ? photoEntry : (photoEntry.image || 'SBS.jpg');
+          const caption = typeof photoEntry === 'object' && photoEntry.caption ? photoEntry.caption : src.split('/').pop();
+          const card = document.createElement('div');
+          card.className = 'editorial-card group cursor-pointer flex flex-col';
+          card.setAttribute('data-current-src', src);
+          card.onclick = () => {
+            const allCards = Array.from(photosGrid.querySelectorAll('.editorial-card'));
+            const lightboxItems = allCards.map((cEl, i) => ({
+              src: cEl.getAttribute('data-current-src') || 'SBS.jpg',
+              couple: couple.title,
+              label: `Picture ${i + 1} of ${allCards.length}`
+            }));
+            openLightboxByIndex(idx, lightboxItems);
+          };
+          card.innerHTML = `
+            <div class="relative overflow-hidden bg-taupe/30 aspect-[4/5] mb-3 shadow-sm">
+              <img src="${src}" alt="${couple.title} Picture ${idx + 1}"
+                   onerror="this.onerror=null; this.src='SBS.jpg';"
+                   class="w-full h-full object-cover editorial-img" />
+              <div class="absolute inset-0 bg-obsidian/0 group-hover:bg-obsidian/20 transition duration-500"></div>
+            </div>
+            <div class="text-center space-y-0.5">
+              <p class="text-[10px] tracking-[0.2em] uppercase text-goldDark font-semibold">${couple.title} &bull; Photo ${idx + 1}/${couple.photos.length}</p>
+              <p class="slot-status text-[11px] text-charcoal/75">${caption}</p>
+            </div>
+          `;
+          photosGrid.appendChild(card);
+        });
+        return;
+      }
+      _origRenderCoupleGallery();
+    };
+
+    loadCmsData();
+
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on('init', user => {
+        if (!user) {
+          window.netlifyIdentity.on('login', () => {
+            document.location.href = '/admin/';
+          });
+        }
+      });
+    }
+  </script>
+</body>
+</html>
