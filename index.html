@@ -1,305 +1,553 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shoots By Saqib | Wedding Photography &amp; 4K Cinema</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #111214;
-      color: #f5f6f8;
-      line-height: 1.6;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    header {
-      background-color: #16181c;
-      border-bottom: 1px solid #2a2d34;
-      padding: 16px 24px;
-    }
-
-    .nav {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .brand {
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: #e5b869;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 24px;
-      font-size: 15px;
-      color: #c7ccd6;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 11px 20px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 14px;
-    }
-
-    .btn-gold {
-      background-color: #e5b869;
-      color: #111214;
-    }
-
-    .btn-dark {
-      background-color: #202329;
-      color: #f5f6f8;
-      border: 1px solid #343842;
-    }
-
-    .hero {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 64px 24px;
-      text-align: center;
-    }
-
-    .eyebrow {
-      font-size: 13px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: #e5b869;
-      margin-bottom: 12px;
-      font-weight: 600;
-    }
-
-    .hero h1 {
-      font-size: 42px;
-      line-height: 1.2;
-      margin-bottom: 16px;
-      color: #ffffff;
-    }
-
-    .hero p {
-      font-size: 17px;
-      color: #b8beca;
-      max-width: 660px;
-      margin: 0 auto 28px;
-    }
-
-    .btn-row {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .section {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 48px 24px;
-      border-top: 1px solid #22252b;
-    }
-
-    .section-title {
-      font-size: 28px;
-      margin-bottom: 8px;
-      color: #ffffff;
-    }
-
-    .section-sub {
-      color: #b8beca;
-      margin-bottom: 28px;
-      font-size: 15px;
-    }
-
-    .cards {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    .card {
-      flex: 1 1 300px;
-      background-color: #1a1d22;
-      border: 1px solid #2a2e37;
-      border-radius: 12px;
-      overflow: hidden;
-    }
-
-    .card img {
-      width: 100%;
-      height: 250px;
-      object-fit: cover;
-      display: block;
-      background-color: #252930;
-    }
-
-    .card-content {
-      padding: 18px;
-    }
-
-    .card h3 {
-      font-size: 18px;
-      margin-bottom: 6px;
-      color: #ffffff;
-    }
-
-    .card p {
-      font-size: 14px;
-      color: #b8beca;
-    }
-
-    .price {
-      font-size: 22px;
-      font-weight: 700;
-      color: #e5b869;
-      margin: 10px 0;
-    }
-
-    .contact-box {
-      background-color: #1a1d22;
-      border: 1px solid #2a2e37;
-      border-radius: 14px;
-      padding: 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 28px 24px;
-      color: #9aa0ac;
-      font-size: 14px;
-      border-top: 1px solid #22252b;
-      margin-top: 24px;
-    }
-
-    @media (max-width: 640px) {
-      .hero h1 {
-        font-size: 30px;
+  <title>Shoots By Saqib | Luxury Wedding Photography &amp; 4K Films in Karachi</title>
+  <meta name="description" content="Where Love Becomes Art. Bespoke fine-art wedding photography and cinematic 4K films in Karachi by Shoots By Saqib (@shootsbysaqib). Wedding packages starting from PKR 29,999 with Free Outdoor Shoot offer for 2026–2027." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0F0E0D',
+            obsidianSoft: '#181614',
+            ivory: '#FAF7F2',
+            linen: '#F2ECE3',
+            taupe: '#E2D8CA',
+            charcoal: '#46403A',
+            gold: '#C5A059',
+            goldDark: '#9B7A3C',
+          }
+        }
       }
     }
+  </script>
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #0F0E0D;
+      font-weight: 300;
+    }
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transform: scale(1.06);
+      transition: opacity 1.8s ease-in-out, transform 8s ease-out;
+    }
+    .hero-slide.active {
+      opacity: 0.72;
+      transform: scale(1);
+    }
+    .editorial-img {
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .editorial-card:hover .editorial-img {
+      transform: scale(1.05);
+    }
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 1px;
+      bottom: -4px;
+      left: 0;
+      background-color: #C5A059;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
   </style>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
-<body>
-  <header>
-    <div class="nav">
-      <a href="#" class="brand">Shoots By Saqib</a>
-      <div class="nav-links">
-        <a href="#galleries">Galleries</a>
-        <a href="#packages">Packages</a>
-        <a href="#contact">Book Now</a>
+<body class="font-sans antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Top Seasonal Offer Announcement Bar -->
+  <div class="bg-gold text-obsidian text-center py-2 px-4 text-[10px] sm:text-xs tracking-[0.22em] uppercase font-semibold">
+    Wedding Bookings Open 2026 &ndash; 2027 &bull; Complimentary Free Outdoor Shoot on Bookings &bull; Limited Slots
+  </div>
+
+  <!-- Luxury Split Top Navigation with Custom Monogram -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-white/10 text-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-24 flex items-center justify-between">
+      <nav class="hidden lg:flex items-center space-x-8 text-[11px] tracking-[0.22em] uppercase text-ivory/80 font-normal">
+        <a href="#about" class="nav-link hover:text-gold transition">About</a>
+        <a href="#portfolio" class="nav-link hover:text-gold transition">Galleries</a>
+        <a href="#services" class="nav-link hover:text-gold transition">Services</a>
+        <a href="#calculator" class="nav-link hover:text-gold transition">Custom Quote</a>
+      </nav>
+
+      <a href="#" class="flex items-center gap-3 mx-auto lg:mx-0 group">
+        <div class="w-11 h-11 rounded-full overflow-hidden border border-gold/60 flex items-center justify-center bg-obsidianSoft group-hover:border-gold transition shrink-0">
+          <img src="logo.png" onerror="this.onerror=null; this.src='logo.jpg'; this.onerror=function(){ this.style.display='none'; this.nextElementSibling.style.display='flex'; };" alt="Shoots By Saqib Logo" class="w-full h-full object-cover" />
+          <span class="hidden w-full h-full items-center justify-center font-serif italic text-base text-gold">SBS</span>
+        </div>
+        <div class="flex flex-col text-left">
+          <span class="font-serif text-xl sm:text-2xl tracking-[0.18em] font-medium text-white uppercase leading-none">Shoots By Saqib</span>
+          <span class="text-[9px] tracking-[0.34em] text-gold uppercase mt-1">Fine-Art Weddings &amp; Films</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center space-x-7 text-[11px] tracking-[0.22em] uppercase text-ivory/80 font-normal">
+        <a href="#investment" class="nav-link hover:text-gold transition">Packages</a>
+        <a href="#investment" class="nav-link text-gold hover:text-white transition">Rate Cards</a>
+        <a href="#contact" class="px-5 py-2.5 bg-gold text-obsidian hover:bg-white transition text-[10px] tracking-[0.22em] font-semibold">Book Date</a>
+      </nav>
+
+      <div class="flex lg:hidden items-center gap-2">
+        <a href="#investment" class="px-3 py-2 border border-gold/70 text-gold text-[10px] tracking-widest uppercase">Rates</a>
+        <a href="#contact" class="px-3.5 py-2 bg-gold text-obsidian text-[10px] tracking-widest uppercase font-semibold">Book</a>
       </div>
-      <a href="#contact" class="btn btn-gold">Book a Shoot</a>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="eyebrow">Wedding Photography &amp; 4K Cinema</div>
-    <h1>Timeless Wedding Stories &amp; Cinematic Frames</h1>
-    <p>
-      Capturing 1-day, 2-day, and 3-day celebrations with editorial color grading,
-      candid emotion, and 4K cinematic storytelling.
-    </p>
-    <div class="btn-row">
-      <a href="#galleries" class="btn btn-gold">Explore Galleries</a>
-      <a href="#packages" class="btn btn-dark">View Packages</a>
-    </div>
-  </section>
+  <!-- Cinematic Auto-Fading Full-Screen Hero Section -->
+  <section class="relative min-h-[90vh] flex items-center justify-center text-center text-white overflow-hidden bg-obsidian">
+    <img src="SBS.jpg" alt="Shoots By Saqib Wedding Editorial 1" class="hero-slide active w-full h-full object-cover object-center" />
+    <img src="SBS1.jpg" onerror="this.src='SBS.jpg'" alt="Shoots By Saqib Wedding Editorial 2" class="hero-slide w-full h-full object-cover object-center" />
+    <img src="SBS2.jpg" onerror="this.src='SBS.jpg'" alt="Shoots By Saqib Wedding Editorial 3" class="hero-slide w-full h-full object-cover object-center" />
+    <img src="SBS3.jpg" onerror="this.src='SBS.jpg'" alt="Shoots By Saqib Wedding Editorial 4" class="hero-slide w-full h-full object-cover object-center" />
 
-  <section id="galleries" class="section">
-    <h2 class="section-title">Featured Galleries</h2>
-    <p class="section-sub">Selected frames from recent celebrations and studio sessions.</p>
-    <div class="cards">
-      <div class="card">
-        <img src="Fasih1.jpeg" alt="Fasih Wedding Gallery" />
-        <div class="card-content">
-          <h3>Fasih &amp; Celebration</h3>
-          <p>Editorial Portraits &amp; Candid Moments</p>
-        </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-obsidian/65 via-obsidian/40 to-obsidian/85"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-20 space-y-6">
+      <div class="inline-flex items-center gap-3 px-4 py-1.5 border border-gold/40 bg-obsidian/50 backdrop-blur-sm text-[10px] sm:text-xs tracking-[0.32em] uppercase text-gold">
+        <span>Karachi &bull; 2026 &ndash; 2027 Bookings Open</span>
+      </div>
+      <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-normal italic leading-[1.05] tracking-wide text-white">
+        Where Love Becomes Art.
+      </h1>
+      <p class="max-w-xl mx-auto text-xs sm:text-sm tracking-[0.18em] uppercase text-white/85 leading-relaxed pt-1">
+        Editorial Photography &amp; 4K Cinema for 1-Day, 2-Day &amp; 3-Day Celebrations
+      </p>
+      <div class="pt-6 flex flex-wrap items-center justify-center gap-4">
+        <a href="#investment"
+           class="px-8 py-4 bg-gold text-obsidian hover:bg-white text-[11px] tracking-[0.25em] uppercase font-semibold transition shadow-xl">
+          View 2026–2027 Packages
+        </a>
+        <a href="#portfolio"
+           class="px-8 py-4 border border-white/75 bg-obsidian/30 backdrop-blur-sm text-white hover:bg-white hover:text-obsidian text-[11px] tracking-[0.25em] uppercase font-medium transition">
+          Explore Wedding Galleries
+        </a>
       </div>
 
-      <div class="card">
-        <img src="Usama1.jpeg" alt="Usama Wedding Gallery" />
-        <div class="card-content">
-          <h3>Usama &amp; Celebration</h3>
-          <p>Cinematic Coverage &amp; Highlight Frames</p>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="hadi1.jpeg" alt="Hadi Wedding Gallery" />
-        <div class="card-content">
-          <h3>Hadi &amp; Celebration</h3>
-          <p>Signature Color Grading &amp; Portraits</p>
-        </div>
+      <div class="pt-8 flex items-center justify-center gap-2.5" id="hero-dots">
+        <button onclick="setHeroSlide(0)" class="w-8 h-0.5 bg-gold transition"></button>
+        <button onclick="setHeroSlide(1)" class="w-4 h-0.5 bg-white/40 transition"></button>
+        <button onclick="setHeroSlide(2)" class="w-4 h-0.5 bg-white/40 transition"></button>
+        <button onclick="setHeroSlide(3)" class="w-4 h-0.5 bg-white/40 transition"></button>
       </div>
     </div>
   </section>
 
-  <section id="packages" class="section">
-    <h2 class="section-title">Coverage Packages</h2>
-    <p class="section-sub">Flexible photography and 4K cinema options starting from 30,000.</p>
-    <div class="cards">
-      <div class="card card-content">
-        <h3>1-Day Event</h3>
-        <div class="price">From 30,000</div>
-        <p>Ideal for single-day wedding functions, nikah, or walima coverage.</p>
-      </div>
-
-      <div class="card card-content">
-        <h3>2-Day Celebration</h3>
-        <div class="price">Custom Quote</div>
-        <p>Complete photography and 4K cinema across two wedding events.</p>
-      </div>
-
-      <div class="card card-content">
-        <h3>3-Day Grand Wedding</h3>
-        <div class="price">Full Coverage</div>
-        <p>End-to-end multi-day coverage with curated galleries and highlights.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="section">
-    <div class="contact-box">
+  <!-- Subtle Luxury Credibility Bar -->
+  <section class="bg-obsidianSoft text-ivory border-b border-white/10 py-6">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
       <div>
-        <h2 class="section-title" style="margin-bottom: 4px;">Planning Your Big Day?</h2>
-        <p style="color: #b8beca;">Reach out on Instagram or Facebook to check date availability and packages.</p>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic">PKR 29,999</p>
+        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">1-Day Packages Starting</p>
       </div>
-      <div class="btn-row">
-        <a href="https://www.instagram.com/shootsbysaqib/" target="_blank" rel="noopener" class="btn btn-gold">Instagram</a>
-        <a href="https://www.facebook.com/shootsbysaqib/" target="_blank" rel="noopener" class="btn btn-dark">Facebook</a>
+      <div>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic">Free Shoot</p>
+        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">Complimentary Outdoor Shoot</p>
+      </div>
+      <div>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic">Promo + Film</p>
+        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">Included in Every Package</p>
+      </div>
+      <div>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic">5.0 &#9733;</p>
+        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">Karachi &amp; Destination</p>
       </div>
     </div>
   </section>
 
-  <footer>
-    &copy; 2026 Shoots By Saqib. All rights reserved.
-  </footer>
-</body>
-</html>
+  <!-- Editorial Welcome / Philosophy Section -->
+  <section id="about" class="py-20 sm:py-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <p class="text-[11px] tracking-[0.32em] uppercase text-goldDark font-medium">Welcome to Shoots By Saqib</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian leading-[1.12]">
+          Your Story, <span class="italic text-goldDark">Beautifully Preserved.</span>
+        </h2>
+        <p class="text-sm sm:text-base text-charcoal leading-relaxed">
+          Every wedding carries its own rhythm, emotion, and family legacy. Our approach blends calm editorial direction with unscripted documentary storytelling—capturing the glances, laughter, and quiet prayers you never want to forget.
+        </p>
+        <p class="text-sm sm:text-base text-charcoal leading-relaxed">
+          From single-day Nikah ceremonies to complete 2-day and 3-day Mehndi, Barat, and Walima celebrations in Karachi, every package includes both cinematic promo highlights and full-length video coverage.
+        </p>
+        <div class="pt-3 flex flex-wrap items-center gap-6">
+          <a href="#investment" class="inline-block border-b border-obsidian pb-1 text-xs tracking-[0.22em] uppercase font-medium text-obsidian hover:text-goldDark hover:border-goldDark transition">
+            Explore 1, 2 &amp; 3 Day Packages &rarr;
+          </a>
+          <a href="https://www.instagram.com/shootsbysaqib/" target="_blank" rel="noopener" class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase font-medium text-goldDark hover:text-obsidian transition">
+            Instagram &nearr;
+          </a>
+          <a href="https://www.facebook.com/shootsbysaqib/" target="_blank" rel="noopener" class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase font-medium text-goldDark hover:text-obsidian transition">
+            Facebook &nearr;
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-6 items-center">
+        <div class="overflow-hidden aspect-[3/4] bg-linen shadow-lg">
+          <img src="SBS1.jpg" onerror="this.src='SBS.jpg'" alt="Wedding Story Frame 1" class="w-full h-full object-cover" />
+        </div>
+        <div class="overflow-hidden aspect-[3/4] bg-linen shadow-lg mt-10 sm:mt-14">
+          <img src="SBS2.jpg" onerror="this.src='SBS.jpg'" alt="Wedding Story Frame 2" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE PORTFOLIO (5 COUPLE FOLDERS: 5 PHOTOS + 1 PROMO EACH) -->
+  <section id="portfolio" class="py-20 sm:py-28 bg-linen/80 border-y border-taupe/70 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">The Portfolio</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
+          Couple Galleries <span class="italic text-goldDark">&amp; Wedding Promos.</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-charcoal pt-1">
+          Select a couple tab below to view their <strong>5 couple photos</strong>.
+        </p>
+      </div>
+
+      <!-- Couple Folder Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12" id="couple-folder-tabs">
+        <button type="button" data-couple="usama-fatima" class="couple-tab active px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-obsidian text-ivory transition">Usama &amp; Fatima</button>
+        <button type="button" data-couple="fasih-malaika" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Fasih &amp; Malaika</button>
+        <button type="button" data-couple="ayesha-taha" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Ayesha &amp; Taha</button>
+        <button type="button" data-couple="zohaib-aliza" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Zohaib &amp; Aliza</button>
+        <button type="button" data-couple="hadi-maryam" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Hadi &amp; Maryam</button>
+      </div>
+
+      <!-- Active Couple Header & Folder Path Info -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-6 mb-8 border-b border-taupe">
+        <div>
+          <p class="text-[10px] tracking-[0.28em] uppercase text-goldDark font-semibold" id="active-couple-folder-path">Root Folder: SBS/</p>
+          <h3 class="font-serif text-3xl text-obsidian mt-0.5" id="active-couple-title">Usama &amp; Fatima</h3>
+        </div>
+        <p class="text-xs text-charcoal" id="active-couple-sub">5 Couple Photos</p>
+      </div>
+
+      <!-- 5 Couple Photos Grid -->
+      <div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10" id="couple-photos-grid"></div>
+      </div>
+
+      <div class="text-center mt-14">
+        <div class="flex flex-wrap items-center justify-center gap-8">
+          <a href="https://www.instagram.com/shootsbysaqib/" target="_blank" rel="noopener"
+             class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase text-charcoal hover:text-goldDark transition">
+            Instagram (@shootsbysaqib) &nearr;
+          </a>
+          <a href="https://www.facebook.com/shootsbysaqib/" target="_blank" rel="noopener"
+             class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase text-charcoal hover:text-goldDark transition">
+            Facebook (Shoots By Saqib) &nearr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE CAPTURE -->
+  <section id="services" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">What We Capture</p>
+      <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
+        Complete Visual Storytelling <span class="italic text-goldDark">for Every Celebration.</span>
+      </h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="group space-y-4">
+        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
+          <img src="SBS3.jpg" onerror="this.src='SBS.jpg'" alt="Bridal Portraits" class="w-full h-full object-cover editorial-img" />
+        </div>
+        <h3 class="font-serif text-2xl text-obsidian">Bridal &amp; Outdoor Shoots</h3>
+        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+          Editorial bridal and outdoor couple portraits crafted to highlight your couture ensemble, jewelry, and chemistry.
+        </p>
+      </div>
+
+      <div class="group space-y-4">
+        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
+          <img src="SBS4.jpg" onerror="this.src='SBS.jpg'" alt="Nikah & Engagement" class="w-full h-full object-cover editorial-img" />
+        </div>
+        <h3 class="font-serif text-2xl text-obsidian">Nikah &amp; Mehndi</h3>
+        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+          Intimate, relaxed portraits and vibrant ceremony storytelling in soft natural and evening lighting across Karachi.
+        </p>
+      </div>
+
+      <div class="group space-y-4">
+        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
+          <img src="SBS5.jpg" onerror="this.src='SBS.jpg'" alt="Digital Albums" class="w-full h-full object-cover editorial-img" />
+        </div>
+        <h3 class="font-serif text-2xl text-obsidian">Luxury Digital Albums</h3>
+        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+          Bespoke hand-designed digital albums preserving your Barat and Walima memories for generations.
+        </p>
+      </div>
+
+      <div class="group space-y-4">
+        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
+          <img src="SBS6.jpg" onerror="this.src='SBS.jpg'" alt="Cinematic Promo & Full Video" class="w-full h-full object-cover editorial-img" />
+        </div>
+        <h3 class="font-serif text-2xl text-obsidian">Promo &amp; Full-Length Films</h3>
+        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+          Every package includes a high-impact cinematic teaser promo plus complete full-length event video coverage.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEHIND THE CAMERA -->
+  <section class="py-20 sm:py-28 bg-obsidian text-ivory reveal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5">
+        <div class="aspect-[4/5] overflow-hidden border border-gold/30 shadow-2xl">
+          <img src="SBS.jpg" alt="Saqib - Lead Photographer at Shoots By Saqib" class="w-full h-full object-cover" />
+        </div>
+      </div>
+      <div class="lg:col-span-7 space-y-6">
+        <p class="text-[11px] tracking-[0.35em] uppercase text-gold font-medium">Behind The Camera</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-white leading-[1.15]">
+          A Calm Presence for Your <span class="italic text-gold">Most Meaningful Moments.</span>
+        </h2>
+        <p class="text-sm sm:text-base text-ivory/80 leading-relaxed">
+          Saqib approaches every wedding with patience, creativity, and genuine respect for the families and traditions that make each celebration deeply personal.
+        </p>
+        <p class="text-sm sm:text-base text-ivory/80 leading-relaxed">
+          Moving seamlessly between composed editorial portraits and unscripted candid emotions, his goal is to help couples feel relaxed, confident, and completely present throughout their celebrations.
+        </p>
+        <div class="pt-3 flex flex-wrap items-center gap-6">
+          <a href="https://wa.me/923703288355?text=Assalam-o-Alaikum%20Saqib!%20I%20visited%20shootsbysaqib.com%20and%20would%20love%20to%20discuss%20our%202026-2027%20wedding%20dates." target="_blank" rel="noopener"
+             class="px-7 py-3.5 bg-gold text-obsidian hover:bg-white text-[11px] tracking-[0.24em] uppercase font-semibold transition">
+            Speak With Saqib
+          </a>
+          <span class="font-serif italic text-2xl text-gold">Muhammad Saqib</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFICIAL 2026-2027 WEDDING PACKAGES -->
+  <section id="investment" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
+    <div class="text-center max-w-3xl mx-auto mb-10 space-y-4">
+      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Official 2026 &ndash; 2027 Investment</p>
+      <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
+        Wedding Photography &amp; <span class="italic text-goldDark">Cinema Packages.</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+        Choose between our <strong>With Digital Album</strong> and <strong>Without Album</strong> collections across 1-Day, 2-Day, and 3-Day celebrations.
+      </p>
+
+      <div class="inline-flex items-center gap-2.5 px-5 py-2 bg-obsidian text-gold border border-gold/50 text-[11px] tracking-[0.22em] uppercase">
+        <span>&#9733; Seasonal Offer: Free Outdoor Shoot Included (2026&ndash;2027 Bookings)</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col items-center gap-5 mb-12">
+      <div class="inline-flex border border-obsidian bg-ivory p-1" id="day-tabs">
+        <button type="button" data-day="1" class="day-tab px-6 py-2.5 text-[11px] tracking-[0.22em] uppercase font-medium bg-obsidian text-ivory transition">One Day</button>
+        <button type="button" data-day="2" class="day-tab px-6 py-2.5 text-[11px] tracking-[0.22em] uppercase font-medium text-obsidian hover:bg-linen transition">Two Days</button>
+        <button type="button" data-day="3" class="day-tab px-6 py-2.5 text-[11px] tracking-[0.22em] uppercase font-medium text-obsidian hover:bg-linen transition">Three Days</button>
+      </div>
+
+      <div class="inline-flex items-center gap-3 bg-linen border border-taupe px-4 py-2">
+        <button type="button" id="btn-with-album" onclick="setAlbumMode(true)"
+                class="px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-semibold bg-gold text-obsidian transition">
+          With Digital Album
+        </button>
+        <button type="button" id="btn-without-album" onclick="setAlbumMode(false)"
+                class="px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-medium text-charcoal hover:text-obsidian transition">
+          Without Album (Save More)
+        </button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 items-stretch" id="official-packages-grid"></div>
+  </section>
+
+  <!-- INTERACTIVE BESPOKE PACKAGE BUILDER -->
+  <section id="calculator" class="py-20 sm:py-24 bg-linen border-y border-taupe/70 reveal">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Instant Quote Selector</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
+          Select Your <span class="italic text-goldDark">Exact Package &amp; Send on WhatsApp.</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-charcoal">
+          Pick your number of days, tier, and album preference to lock your 2026&ndash;2027 slot with the <strong>Free Outdoor Shoot</strong> offer.
+        </p>
+      </div>
+
+      <div class="bg-ivory border border-taupe p-8 sm:p-10 shadow-sm space-y-6">
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">1. Event Duration</label>
+            <select id="est-days" onchange="updateExactEstimator()"
+                    class="w-full px-4 py-3.5 bg-linen/70 border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
+              <option value="1">One Day Package</option>
+              <option value="2">Two Day Package</option>
+              <option value="3">Three Day Package</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">2. Coverage Tier</label>
+            <select id="est-tier" onchange="updateExactEstimator()"
+                    class="w-full px-4 py-3.5 bg-linen/70 border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
+              <option value="basic">Basic (1 Photo + 1 Cinema)</option>
+              <option value="standard" selected>Standard (2 Photo + 1 Cinema)</option>
+              <option value="premium">Premium (2 Photo + 2 Cinema)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">3. Digital Album</label>
+            <select id="est-album" onchange="updateExactEstimator()"
+                    class="w-full px-4 py-3.5 bg-linen/70 border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
+              <option value="with">With Digital Album</option>
+              <option value="without">Without Digital Album</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="p-5 bg-linen/70 border border-taupe/80 text-xs sm:text-sm text-charcoal space-y-1" id="est-deliverables">
+          Loading deliverables...
+        </div>
+
+        <div class="pt-4 border-t border-taupe flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div>
+            <p class="text-[10px] tracking-[0.24em] uppercase text-goldDark font-semibold">Official Package Rate (+ Free Outdoor Shoot)</p>
+            <p class="font-serif text-3xl sm:text-4xl italic text-obsidian" id="est-price">PKR 55,000</p>
+          </div>
+          <button type="button" onclick="sendExactPackageWhatsApp()"
+                  class="w-full sm:w-auto px-8 py-4 bg-obsidian hover:bg-gold hover:text-obsidian text-ivory text-[11px] tracking-[0.24em] uppercase font-semibold transition">
+            Book This Package on WhatsApp &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT LOVE / TESTIMONIALS -->
+  <section class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Client Love &bull; 5.0 &#9733;</p>
+      <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
+        Kind Words From <span class="italic text-goldDark">Our Couples.</span>
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-linen/70 border border-taupe p-8 space-y-4">
+        <p class="text-goldDark text-sm tracking-widest">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="font-serif italic text-xl text-obsidian leading-relaxed">
+          &ldquo;Saqib and his team made us feel so effortless in front of the camera. Every single Nikah and Barat frame looks straight out of a magazine.&rdquo;
+        </p>
+        <div class="pt-2 border-t border-taupe/70">
+          <p class="text-xs tracking-[0.2em] uppercase font-medium text-obsidian">Ayesha &amp; Hamza</p>
+          <p class="text-[11px] text-charcoal/70">DHA Phase 6, Karachi</p>
+        </div>
+      </div>
+
+      <div class="bg-linen/70 border border-taupe p-8 space-y-4">
+        <p class="text-goldDark text-sm tracking-widest">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="font-serif italic text-xl text-obsidian leading-relaxed">
+          &ldquo;We booked the 3-Day Standard package with the free outdoor shoot. Both the digital album and our highlight promo exceeded all expectations!&rdquo;
+        </p>
+        <div class="pt-2 border-t border-taupe/70">
+          <p class="text-xs tracking-[0.2em] uppercase font-medium text-obsidian">Zainab &amp; Bilal</p>
+          <p class="text-[11px] text-charcoal/70">Clifton, Karachi</p>
+        </div>
+      </div>
+
+      <div class="bg-linen/70 border border-taupe p-8 space-y-4">
+        <p class="text-goldDark text-sm tracking-widest">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="font-serif italic text-xl text-obsidian leading-relaxed">
+          &ldquo;Transparent pricing, humble team, and timely delivery of our full-length video and photos. Truly the best wedding photography experience in Karachi.&rdquo;
+        </p>
+        <div class="pt-2 border-t border-taupe/70">
+          <p class="text-xs tracking-[0.2em] uppercase font-medium text-obsidian">Hira &amp; Usman</p>
+          <p class="text-[11px] text-charcoal/70">PECHS, Karachi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKING WITH US -->
+  <section class="py-20 sm:py-24 bg-linen/70 border-y border-taupe/60 reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+        <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Working With Us</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
+          A Thoughtful Experience <span class="italic text-goldDark">From the First Conversation.</span>
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="border-t border-obsidian pt-6 space-y-3">
+          <p class="font-serif text-3xl italic text-goldDark">01</p>
+          <h3 class="font-serif text-2xl text-obsidian">Connect</h3>
+          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+            Share your 2026&ndash;2027 wedding dates, Karachi venues, and preferred 1, 2, or 3-day package.
+          </p>
+        </div>
+
+        <div class="border-t border-obsidian pt-6 space-y-3">
+          <p class="font-serif text-3xl italic text-goldDark">02</p>
+          <h3 class="font-serif text-2xl text-obsidian">Plan</h3>
+          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+            We schedule your complimentary outdoor couple shoot and organize event timelines for stress-free coverage.
+          </p>
+        </div>
+
+        <div class="border-t border-obsidian pt-6 space-y-3">
+          <p class="font-serif text-3xl italic text-goldDark">03</p>
+          <h3 class="font-serif text-2xl text-obsidian">Celebrate</h3>
+          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+            Stay completely present with your loved ones while our photographers and cinematographers capture every moment.
+          </p>
+        </div>
+
+        <div class="border-t border-obsidian pt-6 space-y-3">
+          <p class="font-serif text-3xl italic text-goldDark">04</p>
+          <h3 class="font-serif text-2xl text-obsidian">Relive</h3>
+          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
+            Receive your cinematic promo, full-length wedding video, edited photos, and handcrafted digital album.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUR DATE. YOUR STORY. -->
+  <section id="contact" class="py-20 sm:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
+    <div class="text-center max-w-xl mx-auto mb-12 space-y-3">
+      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Wedding Booking Open 2026 &ndash;
