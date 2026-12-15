@@ -8,14 +8,14 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Montserrat"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           },
           colors: {
             obsidian: '#0F0E0D',
@@ -23,7 +23,7 @@
             ivory: '#FAF7F2',
             linen: '#F2ECE3',
             taupe: '#E2D8CA',
-            charcoal: '#46403A',
+            charcoal: '#3E3934',
             gold: '#C5A059',
             goldDark: '#9B7A3C',
           }
@@ -35,7 +35,8 @@
     body {
       background-color: #FAF7F2;
       color: #0F0E0D;
-      font-weight: 300;
+      font-weight: 400;
+      letter-spacing: -0.005em;
     }
     .hero-slide {
       position: absolute;
@@ -85,14 +86,14 @@
 <body class="font-sans antialiased selection:bg-gold selection:text-obsidian">
 
   <!-- Top Seasonal Offer Announcement Bar -->
-  <div class="bg-gold text-obsidian text-center py-2 px-4 text-[10px] sm:text-xs tracking-[0.22em] uppercase font-semibold">
+  <div class="bg-gold text-obsidian text-center py-2 px-4 text-[10px] sm:text-xs tracking-[0.18em] uppercase font-semibold">
     Wedding Bookings Open 2026 &ndash; 2027 &bull; Complimentary Free Outdoor Shoot on Bookings &bull; Limited Slots
   </div>
 
   <!-- Luxury Split Top Navigation with Custom Monogram -->
   <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-white/10 text-ivory">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-24 flex items-center justify-between">
-      <nav class="hidden lg:flex items-center space-x-8 text-[11px] tracking-[0.22em] uppercase text-ivory/80 font-normal">
+      <nav class="hidden lg:flex items-center space-x-8 text-[11px] tracking-[0.18em] uppercase text-ivory/85 font-medium">
         <a href="#about" class="nav-link hover:text-gold transition">About</a>
         <a href="#portfolio" class="nav-link hover:text-gold transition">Galleries</a>
         <a href="#services" class="nav-link hover:text-gold transition">Services</a>
@@ -105,19 +106,19 @@
           <span class="hidden w-full h-full items-center justify-center font-serif italic text-base text-gold">SBS</span>
         </div>
         <div class="flex flex-col text-left">
-          <span class="font-serif text-xl sm:text-2xl tracking-[0.18em] font-medium text-white uppercase leading-none">Shoots By Saqib</span>
-          <span class="text-[9px] tracking-[0.34em] text-gold uppercase mt-1">Fine-Art Weddings &amp; Films</span>
+          <span class="font-serif text-xl sm:text-2xl tracking-[0.12em] font-semibold text-white uppercase leading-none">Shoots By Saqib</span>
+          <span class="text-[9px] tracking-[0.28em] text-gold uppercase font-medium mt-1">Fine-Art Weddings &amp; Films</span>
         </div>
       </a>
 
-      <nav class="hidden lg:flex items-center space-x-7 text-[11px] tracking-[0.22em] uppercase text-ivory/80 font-normal">
+      <nav class="hidden lg:flex items-center space-x-7 text-[11px] tracking-[0.18em] uppercase text-ivory/85 font-medium">
         <a href="#investment" class="nav-link hover:text-gold transition">Packages</a>
         <a href="#investment" class="nav-link text-gold hover:text-white transition">Rate Cards</a>
-        <a href="#contact" class="px-5 py-2.5 bg-gold text-obsidian hover:bg-white transition text-[10px] tracking-[0.22em] font-semibold">Book Date</a>
+        <a href="#contact" class="px-5 py-2.5 bg-gold text-obsidian hover:bg-white transition text-[10px] tracking-[0.18em] font-semibold">Book Date</a>
       </nav>
 
       <div class="flex lg:hidden items-center gap-2">
-        <a href="#investment" class="px-3 py-2 border border-gold/70 text-gold text-[10px] tracking-widest uppercase">Rates</a>
+        <a href="#investment" class="px-3 py-2 border border-gold/70 text-gold text-[10px] tracking-widest uppercase font-medium">Rates</a>
         <a href="#contact" class="px-3.5 py-2 bg-gold text-obsidian text-[10px] tracking-widest uppercase font-semibold">Book</a>
       </div>
     </div>
@@ -133,22 +134,22 @@
     <div class="absolute inset-0 bg-gradient-to-b from-obsidian/65 via-obsidian/40 to-obsidian/85"></div>
 
     <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-20 space-y-6">
-      <div class="inline-flex items-center gap-3 px-4 py-1.5 border border-gold/40 bg-obsidian/50 backdrop-blur-sm text-[10px] sm:text-xs tracking-[0.32em] uppercase text-gold">
+      <div class="inline-flex items-center gap-3 px-4 py-1.5 border border-gold/40 bg-obsidian/50 backdrop-blur-sm text-[10px] sm:text-xs tracking-[0.25em] uppercase text-gold font-medium">
         <span>Karachi &bull; 2026 &ndash; 2027 Bookings Open</span>
       </div>
-      <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-normal italic leading-[1.05] tracking-wide text-white">
+      <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-medium italic leading-[1.1] tracking-normal text-white">
         Where Love Becomes Art.
       </h1>
-      <p class="max-w-xl mx-auto text-xs sm:text-sm tracking-[0.18em] uppercase text-white/85 leading-relaxed pt-1">
+      <p class="max-w-xl mx-auto text-xs sm:text-sm tracking-[0.15em] uppercase text-white/90 font-medium leading-relaxed pt-1">
         Editorial Photography &amp; 4K Cinema for 1-Day, 2-Day &amp; 3-Day Celebrations
       </p>
       <div class="pt-6 flex flex-wrap items-center justify-center gap-4">
         <a href="#investment"
-           class="px-8 py-4 bg-gold text-obsidian hover:bg-white text-[11px] tracking-[0.25em] uppercase font-semibold transition shadow-xl">
+           class="px-8 py-4 bg-gold text-obsidian hover:bg-white text-[11px] tracking-[0.2em] uppercase font-semibold transition shadow-xl">
           View 2026–2027 Packages
         </a>
         <a href="#portfolio"
-           class="px-8 py-4 border border-white/75 bg-obsidian/30 backdrop-blur-sm text-white hover:bg-white hover:text-obsidian text-[11px] tracking-[0.25em] uppercase font-medium transition">
+           class="px-8 py-4 border border-white/75 bg-obsidian/30 backdrop-blur-sm text-white hover:bg-white hover:text-obsidian text-[11px] tracking-[0.2em] uppercase font-semibold transition">
           Explore Wedding Galleries
         </a>
       </div>
@@ -166,20 +167,20 @@
   <section class="bg-obsidianSoft text-ivory border-b border-white/10 py-6">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
       <div>
-        <p class="font-serif text-2xl sm:text-3xl text-gold italic">PKR 29,999</p>
-        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">1-Day Packages Starting</p>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic font-medium">PKR 29,999</p>
+        <p class="text-[10px] tracking-[0.2em] uppercase text-ivory/75 font-medium mt-1">1-Day Packages Starting</p>
       </div>
       <div>
-        <p class="font-serif text-2xl sm:text-3xl text-gold italic">Free Shoot</p>
-        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">Complimentary Outdoor Shoot</p>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic font-medium">Free Shoot</p>
+        <p class="text-[10px] tracking-[0.2em] uppercase text-ivory/75 font-medium mt-1">Complimentary Outdoor Shoot</p>
       </div>
       <div>
-        <p class="font-serif text-2xl sm:text-3xl text-gold italic">Promo + Film</p>
-        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">Included in Every Package</p>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic font-medium">Promo + Film</p>
+        <p class="text-[10px] tracking-[0.2em] uppercase text-ivory/75 font-medium mt-1">Included in Every Package</p>
       </div>
       <div>
-        <p class="font-serif text-2xl sm:text-3xl text-gold italic">5.0 &#9733;</p>
-        <p class="text-[10px] tracking-[0.24em] uppercase text-ivory/70 mt-1">Karachi &amp; Destination</p>
+        <p class="font-serif text-2xl sm:text-3xl text-gold italic font-medium">5.0 &#9733;</p>
+        <p class="text-[10px] tracking-[0.2em] uppercase text-ivory/75 font-medium mt-1">Karachi &amp; Destination</p>
       </div>
     </div>
   </section>
@@ -188,8 +189,8 @@
   <section id="about" class="py-20 sm:py-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
     <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
       <div class="lg:col-span-6 space-y-6">
-        <p class="text-[11px] tracking-[0.32em] uppercase text-goldDark font-medium">Welcome to Shoots By Saqib</p>
-        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian leading-[1.12]">
+        <p class="text-[11px] tracking-[0.26em] uppercase text-goldDark font-semibold">Welcome to Shoots By Saqib</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-obsidian leading-[1.15]">
           Your Story, <span class="italic text-goldDark">Beautifully Preserved.</span>
         </h2>
         <p class="text-sm sm:text-base text-charcoal leading-relaxed">
@@ -199,13 +200,13 @@
           From single-day Nikah ceremonies to complete 2-day and 3-day Mehndi, Barat, and Walima celebrations in Karachi, every package includes both cinematic promo highlights and full-length video coverage.
         </p>
         <div class="pt-3 flex flex-wrap items-center gap-6">
-          <a href="#investment" class="inline-block border-b border-obsidian pb-1 text-xs tracking-[0.22em] uppercase font-medium text-obsidian hover:text-goldDark hover:border-goldDark transition">
+          <a href="#investment" class="inline-block border-b border-obsidian pb-1 text-xs tracking-[0.18em] uppercase font-semibold text-obsidian hover:text-goldDark hover:border-goldDark transition">
             Explore 1, 2 &amp; 3 Day Packages &rarr;
           </a>
-          <a href="https://www.instagram.com/shootsbysaqib/" target="_blank" rel="noopener" class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase font-medium text-goldDark hover:text-obsidian transition">
+          <a href="https://www.instagram.com/shootsbysaqib/" target="_blank" rel="noopener" class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.18em] uppercase font-semibold text-goldDark hover:text-obsidian transition">
             Instagram &nearr;
           </a>
-          <a href="https://www.facebook.com/shootsbysaqib/" target="_blank" rel="noopener" class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase font-medium text-goldDark hover:text-obsidian transition">
+          <a href="https://www.facebook.com/shootsbysaqib/" target="_blank" rel="noopener" class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.18em] uppercase font-semibold text-goldDark hover:text-obsidian transition">
             Facebook &nearr;
           </a>
         </div>
@@ -222,12 +223,12 @@
     </div>
   </section>
 
-  <!-- THE PORTFOLIO (5 COUPLE FOLDERS: 5 PHOTOS + 1 PROMO EACH) -->
+  <!-- THE PORTFOLIO -->
   <section id="portfolio" class="py-20 sm:py-28 bg-linen/80 border-y border-taupe/70 reveal">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
       <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
-        <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">The Portfolio</p>
-        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
+        <p class="text-[11px] tracking-[0.28em] uppercase text-goldDark font-semibold">The Portfolio</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-obsidian">
           Couple Galleries <span class="italic text-goldDark">&amp; Wedding Promos.</span>
         </h2>
         <p class="text-xs sm:text-sm text-charcoal pt-1">
@@ -237,20 +238,20 @@
 
       <!-- Couple Folder Tabs -->
       <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12" id="couple-folder-tabs">
-        <button type="button" data-couple="usama-fatima" class="couple-tab active px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-obsidian text-ivory transition">Usama &amp; Fatima</button>
-        <button type="button" data-couple="fasih-malaika" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Fasih &amp; Malaika</button>
-        <button type="button" data-couple="ayesha-taha" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Ayesha &amp; Taha</button>
-        <button type="button" data-couple="zohaib-aliza" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Zohaib &amp; Aliza</button>
-        <button type="button" data-couple="hadi-maryam" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Hadi &amp; Maryam</button>
+        <button type="button" data-couple="usama-fatima" class="couple-tab active px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-medium bg-obsidian text-ivory transition">Usama &amp; Fatima</button>
+        <button type="button" data-couple="fasih-malaika" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-medium bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Fasih &amp; Malaika</button>
+        <button type="button" data-couple="ayesha-taha" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-medium bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Ayesha &amp; Taha</button>
+        <button type="button" data-couple="zohaib-aliza" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-medium bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Zohaib &amp; Aliza</button>
+        <button type="button" data-couple="hadi-maryam" class="couple-tab px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-medium bg-ivory text-charcoal border border-taupe hover:border-obsidian transition">Hadi &amp; Maryam</button>
       </div>
 
       <!-- Active Couple Header & Folder Path Info -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-6 mb-8 border-b border-taupe">
         <div>
-          <p class="text-[10px] tracking-[0.28em] uppercase text-goldDark font-semibold" id="active-couple-folder-path">Root Folder: SBS/</p>
-          <h3 class="font-serif text-3xl text-obsidian mt-0.5" id="active-couple-title">Usama &amp; Fatima</h3>
+          <p class="text-[10px] tracking-[0.22em] uppercase text-goldDark font-semibold" id="active-couple-folder-path">Root Folder: SBS/</p>
+          <h3 class="font-serif text-3xl font-medium text-obsidian mt-0.5" id="active-couple-title">Usama &amp; Fatima</h3>
         </div>
-        <p class="text-xs text-charcoal" id="active-couple-sub">5 Couple Photos</p>
+        <p class="text-xs text-charcoal font-medium" id="active-couple-sub">5 Couple Photos</p>
       </div>
 
       <!-- 5 Couple Photos Grid -->
@@ -261,11 +262,11 @@
       <div class="text-center mt-14">
         <div class="flex flex-wrap items-center justify-center gap-8">
           <a href="https://www.instagram.com/shootsbysaqib/" target="_blank" rel="noopener"
-             class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase text-charcoal hover:text-goldDark transition">
+             class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.18em] uppercase font-medium text-charcoal hover:text-goldDark transition">
             Instagram (@shootsbysaqib) &nearr;
           </a>
           <a href="https://www.facebook.com/shootsbysaqib/" target="_blank" rel="noopener"
-             class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.22em] uppercase text-charcoal hover:text-goldDark transition">
+             class="inline-block border-b border-goldDark pb-1 text-xs tracking-[0.18em] uppercase font-medium text-charcoal hover:text-goldDark transition">
             Facebook (Shoots By Saqib) &nearr;
           </a>
         </div>
@@ -276,919 +277,4 @@
   <!-- WHAT WE CAPTURE -->
   <section id="services" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
     <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">What We Capture</p>
-      <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
-        Complete Visual Storytelling <span class="italic text-goldDark">for Every Celebration.</span>
-      </h2>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-      <div class="group space-y-4">
-        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
-          <img src="SBS3.jpg" onerror="this.src='SBS.jpg'" alt="Bridal Portraits" class="w-full h-full object-cover editorial-img" />
-        </div>
-        <h3 class="font-serif text-2xl text-obsidian">Bridal &amp; Outdoor Shoots</h3>
-        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-          Editorial bridal and outdoor couple portraits crafted to highlight your couture ensemble, jewelry, and chemistry.
-        </p>
-      </div>
-
-      <div class="group space-y-4">
-        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
-          <img src="SBS4.jpg" onerror="this.src='SBS.jpg'" alt="Nikah & Engagement" class="w-full h-full object-cover editorial-img" />
-        </div>
-        <h3 class="font-serif text-2xl text-obsidian">Nikah &amp; Mehndi</h3>
-        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-          Intimate, relaxed portraits and vibrant ceremony storytelling in soft natural and evening lighting across Karachi.
-        </p>
-      </div>
-
-      <div class="group space-y-4">
-        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
-          <img src="SBS5.jpg" onerror="this.src='SBS.jpg'" alt="Digital Albums" class="w-full h-full object-cover editorial-img" />
-        </div>
-        <h3 class="font-serif text-2xl text-obsidian">Luxury Digital Albums</h3>
-        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-          Bespoke hand-designed digital albums preserving your Barat and Walima memories for generations.
-        </p>
-      </div>
-
-      <div class="group space-y-4">
-        <div class="aspect-[3/4] overflow-hidden bg-linen shadow-sm">
-          <img src="SBS6.jpg" onerror="this.src='SBS.jpg'" alt="Cinematic Promo & Full Video" class="w-full h-full object-cover editorial-img" />
-        </div>
-        <h3 class="font-serif text-2xl text-obsidian">Promo &amp; Full-Length Films</h3>
-        <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-          Every package includes a high-impact cinematic teaser promo plus complete full-length event video coverage.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- BEHIND THE CAMERA -->
-  <section class="py-20 sm:py-28 bg-obsidian text-ivory reveal">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 grid lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-5">
-        <div class="aspect-[4/5] overflow-hidden border border-gold/30 shadow-2xl">
-          <img src="SBS.jpg" alt="Saqib - Lead Photographer at Shoots By Saqib" class="w-full h-full object-cover" />
-        </div>
-      </div>
-      <div class="lg:col-span-7 space-y-6">
-        <p class="text-[11px] tracking-[0.35em] uppercase text-gold font-medium">Behind The Camera</p>
-        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-white leading-[1.15]">
-          A Calm Presence for Your <span class="italic text-gold">Most Meaningful Moments.</span>
-        </h2>
-        <p class="text-sm sm:text-base text-ivory/80 leading-relaxed">
-          Saqib approaches every wedding with patience, creativity, and genuine respect for the families and traditions that make each celebration deeply personal.
-        </p>
-        <p class="text-sm sm:text-base text-ivory/80 leading-relaxed">
-          Moving seamlessly between composed editorial portraits and unscripted candid emotions, his goal is to help couples feel relaxed, confident, and completely present throughout their celebrations.
-        </p>
-        <div class="pt-3 flex flex-wrap items-center gap-6">
-          <a href="https://wa.me/923703288355?text=Assalam-o-Alaikum%20Saqib!%20I%20visited%20shootsbysaqib.com%20and%20would%20love%20to%20discuss%20our%202026-2027%20wedding%20dates." target="_blank" rel="noopener"
-             class="px-7 py-3.5 bg-gold text-obsidian hover:bg-white text-[11px] tracking-[0.24em] uppercase font-semibold transition">
-            Speak With Saqib
-          </a>
-          <span class="font-serif italic text-2xl text-gold">Muhammad Saqib</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- OFFICIAL 2026-2027 WEDDING PACKAGES -->
-  <section id="investment" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
-    <div class="text-center max-w-3xl mx-auto mb-10 space-y-4">
-      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Official 2026 &ndash; 2027 Investment</p>
-      <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
-        Wedding Photography &amp; <span class="italic text-goldDark">Cinema Packages.</span>
-      </h2>
-      <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-        Choose between our <strong>With Digital Album</strong> and <strong>Without Album</strong> collections across 1-Day, 2-Day, and 3-Day celebrations.
-      </p>
-
-      <div class="inline-flex items-center gap-2.5 px-5 py-2 bg-obsidian text-gold border border-gold/50 text-[11px] tracking-[0.22em] uppercase">
-        <span>&#9733; Seasonal Offer: Free Outdoor Shoot Included (2026&ndash;2027 Bookings)</span>
-      </div>
-    </div>
-
-    <div class="flex flex-col items-center gap-5 mb-12">
-      <div class="inline-flex border border-obsidian bg-ivory p-1" id="day-tabs">
-        <button type="button" data-day="1" class="day-tab px-6 py-2.5 text-[11px] tracking-[0.22em] uppercase font-medium bg-obsidian text-ivory transition">One Day</button>
-        <button type="button" data-day="2" class="day-tab px-6 py-2.5 text-[11px] tracking-[0.22em] uppercase font-medium text-obsidian hover:bg-linen transition">Two Days</button>
-        <button type="button" data-day="3" class="day-tab px-6 py-2.5 text-[11px] tracking-[0.22em] uppercase font-medium text-obsidian hover:bg-linen transition">Three Days</button>
-      </div>
-
-      <div class="inline-flex items-center gap-3 bg-linen border border-taupe px-4 py-2">
-        <button type="button" id="btn-with-album" onclick="setAlbumMode(true)"
-                class="px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-semibold bg-gold text-obsidian transition">
-          With Digital Album
-        </button>
-        <button type="button" id="btn-without-album" onclick="setAlbumMode(false)"
-                class="px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-medium text-charcoal hover:text-obsidian transition">
-          Without Album (Save More)
-        </button>
-      </div>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-8 items-stretch" id="official-packages-grid"></div>
-  </section>
-
-  <!-- INTERACTIVE BESPOKE PACKAGE BUILDER -->
-  <section id="calculator" class="py-20 sm:py-24 bg-linen border-y border-taupe/70 reveal">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-10">
-      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
-        <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Instant Quote Selector</p>
-        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
-          Select Your <span class="italic text-goldDark">Exact Package &amp; Send on WhatsApp.</span>
-        </h2>
-        <p class="text-xs sm:text-sm text-charcoal">
-          Pick your number of days, tier, and album preference to lock your 2026&ndash;2027 slot with the <strong>Free Outdoor Shoot</strong> offer.
-        </p>
-      </div>
-
-      <div class="bg-ivory border border-taupe p-8 sm:p-10 shadow-sm space-y-6">
-        <div class="grid sm:grid-cols-3 gap-4">
-          <div>
-            <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">1. Event Duration</label>
-            <select id="est-days" onchange="updateExactEstimator()"
-                    class="w-full px-4 py-3.5 bg-linen/70 border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
-              <option value="1">One Day Package</option>
-              <option value="2">Two Day Package</option>
-              <option value="3">Three Day Package</option>
-            </select>
-          </div>
-
-          <div>
-            <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">2. Coverage Tier</label>
-            <select id="est-tier" onchange="updateExactEstimator()"
-                    class="w-full px-4 py-3.5 bg-linen/70 border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
-              <option value="basic">Basic (1 Photo + 1 Cinema)</option>
-              <option value="standard" selected>Standard (2 Photo + 1 Cinema)</option>
-              <option value="premium">Premium (2 Photo + 2 Cinema)</option>
-            </select>
-          </div>
-
-          <div>
-            <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">3. Digital Album</label>
-            <select id="est-album" onchange="updateExactEstimator()"
-                    class="w-full px-4 py-3.5 bg-linen/70 border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
-              <option value="with">With Digital Album</option>
-              <option value="without">Without Digital Album</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="p-5 bg-linen/70 border border-taupe/80 text-xs sm:text-sm text-charcoal space-y-1" id="est-deliverables">
-          Loading deliverables...
-        </div>
-
-        <div class="pt-4 border-t border-taupe flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div>
-            <p class="text-[10px] tracking-[0.24em] uppercase text-goldDark font-semibold">Official Package Rate (+ Free Outdoor Shoot)</p>
-            <p class="font-serif text-3xl sm:text-4xl italic text-obsidian" id="est-price">PKR 55,000</p>
-          </div>
-          <button type="button" onclick="sendExactPackageWhatsApp()"
-                  class="w-full sm:w-auto px-8 py-4 bg-obsidian hover:bg-gold hover:text-obsidian text-ivory text-[11px] tracking-[0.24em] uppercase font-semibold transition">
-            Book This Package on WhatsApp &rarr;
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CLIENT LOVE / TESTIMONIALS -->
-  <section class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
-    <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Client Love &bull; 5.0 &#9733;</p>
-      <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
-        Kind Words From <span class="italic text-goldDark">Our Couples.</span>
-      </h2>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="bg-linen/70 border border-taupe p-8 space-y-4">
-        <p class="text-goldDark text-sm tracking-widest">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-        <p class="font-serif italic text-xl text-obsidian leading-relaxed">
-          &ldquo;Saqib and his team made us feel so effortless in front of the camera. Every single Nikah and Barat frame looks straight out of a magazine.&rdquo;
-        </p>
-        <div class="pt-2 border-t border-taupe/70">
-          <p class="text-xs tracking-[0.2em] uppercase font-medium text-obsidian">Ayesha &amp; Hamza</p>
-          <p class="text-[11px] text-charcoal/70">DHA Phase 6, Karachi</p>
-        </div>
-      </div>
-
-      <div class="bg-linen/70 border border-taupe p-8 space-y-4">
-        <p class="text-goldDark text-sm tracking-widest">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-        <p class="font-serif italic text-xl text-obsidian leading-relaxed">
-          &ldquo;We booked the 3-Day Standard package with the free outdoor shoot. Both the digital album and our highlight promo exceeded all expectations!&rdquo;
-        </p>
-        <div class="pt-2 border-t border-taupe/70">
-          <p class="text-xs tracking-[0.2em] uppercase font-medium text-obsidian">Zainab &amp; Bilal</p>
-          <p class="text-[11px] text-charcoal/70">Clifton, Karachi</p>
-        </div>
-      </div>
-
-      <div class="bg-linen/70 border border-taupe p-8 space-y-4">
-        <p class="text-goldDark text-sm tracking-widest">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-        <p class="font-serif italic text-xl text-obsidian leading-relaxed">
-          &ldquo;Transparent pricing, humble team, and timely delivery of our full-length video and photos. Truly the best wedding photography experience in Karachi.&rdquo;
-        </p>
-        <div class="pt-2 border-t border-taupe/70">
-          <p class="text-xs tracking-[0.2em] uppercase font-medium text-obsidian">Hira &amp; Usman</p>
-          <p class="text-[11px] text-charcoal/70">PECHS, Karachi</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WORKING WITH US -->
-  <section class="py-20 sm:py-24 bg-linen/70 border-y border-taupe/60 reveal">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
-      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-        <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Working With Us</p>
-        <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
-          A Thoughtful Experience <span class="italic text-goldDark">From the First Conversation.</span>
-        </h2>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div class="border-t border-obsidian pt-6 space-y-3">
-          <p class="font-serif text-3xl italic text-goldDark">01</p>
-          <h3 class="font-serif text-2xl text-obsidian">Connect</h3>
-          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-            Share your 2026&ndash;2027 wedding dates, Karachi venues, and preferred 1, 2, or 3-day package.
-          </p>
-        </div>
-
-        <div class="border-t border-obsidian pt-6 space-y-3">
-          <p class="font-serif text-3xl italic text-goldDark">02</p>
-          <h3 class="font-serif text-2xl text-obsidian">Plan</h3>
-          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-            We schedule your complimentary outdoor couple shoot and organize event timelines for stress-free coverage.
-          </p>
-        </div>
-
-        <div class="border-t border-obsidian pt-6 space-y-3">
-          <p class="font-serif text-3xl italic text-goldDark">03</p>
-          <h3 class="font-serif text-2xl text-obsidian">Celebrate</h3>
-          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-            Stay completely present with your loved ones while our photographers and cinematographers capture every moment.
-          </p>
-        </div>
-
-        <div class="border-t border-obsidian pt-6 space-y-3">
-          <p class="font-serif text-3xl italic text-goldDark">04</p>
-          <h3 class="font-serif text-2xl text-obsidian">Relive</h3>
-          <p class="text-xs sm:text-sm text-charcoal leading-relaxed">
-            Receive your cinematic promo, full-length wedding video, edited photos, and handcrafted digital album.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- YOUR DATE. YOUR STORY. -->
-  <section id="contact" class="py-20 sm:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-10 reveal">
-    <div class="text-center max-w-xl mx-auto mb-12 space-y-3">
-      <p class="text-[11px] tracking-[0.35em] uppercase text-goldDark font-medium">Wedding Booking Open 2026 &ndash; 2027</p>
-      <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian">
-        Reserve Your Dates <span class="italic text-goldDark">&amp; Free Outdoor Shoot.</span>
-      </h2>
-      <p class="text-xs sm:text-sm text-charcoal">
-        Limited slots available for 2026&ndash;2027. Submit your details below to check availability directly on WhatsApp (<strong>0370-3288355</strong>).
-      </p>
-    </div>
-
-    <form id="whatsapp-quote-form" class="bg-linen/80 border border-taupe p-8 sm:p-12 grid sm:grid-cols-2 gap-6 shadow-sm">
-      <div>
-        <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">Couple / Your Name</label>
-        <input type="text" id="clientName" required placeholder="e.g. Hamza & Ayesha"
-               class="w-full px-4 py-3.5 bg-ivory border border-taupe text-obsidian placeholder-charcoal/40 focus:outline-none focus:border-obsidian text-sm" />
-      </div>
-
-      <div>
-        <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">Event Date</label>
-        <input type="date" id="eventDate" required
-               class="w-full px-4 py-3.5 bg-ivory border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm" />
-      </div>
-
-      <div>
-        <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">Preferred Package</label>
-        <select id="eventType"
-                class="w-full px-4 py-3.5 bg-ivory border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
-          <option value="One Day Package (Starting PKR 29,999)">One Day Package (PKR 29,999 – 85,000)</option>
-          <option value="Two Day Package (Starting PKR 59,999)">Two Day Package (PKR 59,999 – 170,000)</option>
-          <option value="Three Day Package (Starting PKR 89,999)">Three Day Package (PKR 89,999 – 255,000)</option>
-          <option value="Custom Multi-Event Inquiry">Custom Multi-Event Inquiry</option>
-        </select>
-      </div>
-
-      <div>
-        <label class="block text-[10px] tracking-[0.22em] uppercase text-charcoal font-medium mb-2">Venue / Area</label>
-        <select id="venueArea"
-                class="w-full px-4 py-3.5 bg-ivory border border-taupe text-obsidian focus:outline-none focus:border-obsidian text-sm">
-          <option value="DHA / Clifton, Karachi">DHA / Clifton, Karachi</option>
-          <option value="PECHS / Bahadurabad / Karsaz, Karachi">PECHS / Bahadurabad / Karsaz, Karachi</option>
-          <option value="North Nazimabad / Gulshan, Karachi">North Nazimabad / Gulshan, Karachi</option>
-          <option value="Other Karachi Venue">Other Karachi Venue</option>
-          <option value="Destination Wedding">Destination Wedding</option>
-        </select>
-      </div>
-
-      <div class="sm:col-span-2 pt-2">
-        <button type="submit"
-                class="w-full py-4 bg-obsidian hover:bg-gold hover:text-obsidian text-ivory text-[11px] tracking-[0.26em] uppercase font-semibold transition">
-          Check 2026–2027 Availability on WhatsApp (0370-3288355) &rarr;
-        </button>
-      </div>
-    </form>
-  </section>
-
-  <!-- Luxury Obsidian Editorial Footer -->
-  <footer class="bg-obsidian text-ivory/80 py-16 border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 text-center space-y-6">
-      <div class="flex flex-col items-center">
-        <div class="w-14 h-14 rounded-full overflow-hidden border border-gold/60 flex items-center justify-center bg-obsidianSoft mb-3">
-          <img src="logo.png" onerror="this.onerror=null; this.src='logo.jpg'; this.onerror=function(){ this.style.display='none'; this.nextElementSibling.style.display='flex'; };" alt="Shoots By Saqib Logo" class="w-full h-full object-cover" />
-          <span class="hidden w-full h-full items-center justify-center font-serif italic text-lg text-gold">SBS</span>
-        </div>
-        <p class="font-serif text-3xl tracking-[0.18em] text-white uppercase">Shoots By Saqib</p>
-        <p class="font-serif italic text-base text-gold mt-1">Where Love Becomes Art &bull; Karachi, Pakistan</p>
-      </div>
-      <div class="flex flex-wrap items-center justify-center gap-8 text-[11px] tracking-[0.22em] uppercase">
-        <a href="#about" class="hover:text-gold transition">About</a>
-        <a href="#portfolio" class="hover:text-gold transition">Galleries</a>
-        <a href="#services" class="hover:text-gold transition">Services</a>
-        <a href="#investment" class="hover:text-gold transition">2026–2027 Packages</a>
-        <a href="#contact" class="hover:text-gold transition">Book Date</a>
-      </div>
-      <div class="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-ivory/50 gap-3">
-        <p>&copy; 2026 Shoots By Saqib (shootsbysaqib.com). All Rights Reserved.</p>
-        <div class="flex flex-wrap items-center justify-center gap-5">
-          <a href="https://wa.me/923703288355" target="_blank" rel="noopener" class="hover:text-gold">WhatsApp: 0370-3288355</a>
-          <a href="https://www.instagram.com/shootsbysaqib/" target="_blank" rel="noopener" class="hover:text-gold">Instagram (@shootsbysaqib)</a>
-          <a href="https://www.facebook.com/shootsbysaqib/" target="_blank" rel="noopener" class="hover:text-gold">Facebook</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp Concierge Button -->
-  <a href="https://wa.me/923703288355?text=Assalam-o-Alaikum%20Saqib!%20I%20visited%20shootsbysaqib.com%20and%20want%20to%20inquire%20about%202026-2027%20wedding%20packages%20with%20the%20Free%20Outdoor%20Shoot." target="_blank" rel="noopener"
-     aria-label="Chat on WhatsApp"
-     class="fixed bottom-6 right-6 z-50 bg-obsidian hover:bg-gold text-ivory hover:text-obsidian border border-gold/60 px-5 py-3.5 shadow-2xl flex items-center gap-2.5 text-[11px] tracking-[0.2em] uppercase font-medium transition">
-    <span class="w-2 h-2 rounded-full bg-[#25D366]"></span>
-    <span>WhatsApp Us</span>
-  </a>
-
-  <!-- Full-Screen Editorial Lightbox Modal -->
-  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
-    <div class="relative max-w-4xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
-      <button onclick="closeLightbox()" class="self-end mb-3 text-white/80 hover:text-gold text-[11px] tracking-[0.25em] uppercase">Close [ESC] &times;</button>
-      <div class="relative w-full flex items-center justify-center">
-        <button onclick="navigateLightbox(-1)" class="absolute left-2 sm:left-4 z-10 bg-black/70 hover:bg-gold hover:text-obsidian text-white w-11 h-11 flex items-center justify-center border border-white/20 transition">&larr;</button>
-        <img id="lightbox-img" src="" alt="Wedding Frame" class="max-h-[78vh] w-auto object-contain" />
-        <button onclick="navigateLightbox(1)" class="absolute right-2 sm:right-4 z-10 bg-black/70 hover:bg-gold hover:text-obsidian text-white w-11 h-11 flex items-center justify-center border border-white/20 transition">&rarr;</button>
-      </div>
-      <p id="lightbox-caption" class="text-center text-white font-serif italic text-xl mt-4"></p>
-    </div>
-  </div>
-
-  <script>
-    const heroSlides = document.querySelectorAll('.hero-slide');
-    const heroDots = document.querySelectorAll('#hero-dots button');
-    let currentSlide = 0;
-
-    function setHeroSlide(idx) {
-      heroSlides.forEach((s, i) => s.classList.toggle('active', i === idx));
-      heroDots.forEach((d, i) => {
-        d.className = i === idx ? 'w-8 h-0.5 bg-gold transition' : 'w-4 h-0.5 bg-white/40 transition';
-      });
-      currentSlide = idx;
-    }
-    setInterval(() => setHeroSlide((currentSlide + 1) % heroSlides.length), 5000);
-
-    const packagesCatalog = {
-      "1": {
-        label: "One Day Package",
-        with: [
-          {
-            tier: "Basic",
-            price: "PKR 45,000",
-            featured: false,
-            items: ["01 Photographer", "01 Cinematographer", "01 Digital Album", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Standard",
-            price: "PKR 55,000",
-            featured: true,
-            items: ["02 Photographers", "01 Cinematographer", "01 Digital Album", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Premium",
-            price: "PKR 85,000",
-            featured: false,
-            items: ["02 Photographers", "02 Cinematographers", "02 Digital Albums", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          }
-        ],
-        without: [
-          {
-            tier: "Basic",
-            price: "PKR 29,999",
-            featured: false,
-            items: ["01 Photographer", "01 Cinematographer", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Standard",
-            price: "PKR 39,999",
-            featured: true,
-            items: ["02 Photographers", "01 Cinematographer", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Premium",
-            price: "PKR 59,999",
-            featured: false,
-            items: ["02 Photographers", "02 Cinematographers", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          }
-        ]
-      },
-      "2": {
-        label: "Two Day Package",
-        with: [
-          {
-            tier: "Basic",
-            price: "PKR 90,000",
-            featured: false,
-            items: ["01 Photographer", "01 Cinematographer", "01 Digital Album", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Standard",
-            price: "PKR 110,000",
-            featured: true,
-            items: ["02 Photographers", "01 Cinematographer", "01 Digital Album", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Premium",
-            price: "PKR 170,000",
-            featured: false,
-            items: ["02 Photographers", "02 Cinematographers", "02 Digital Albums", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          }
-        ],
-        without: [
-          {
-            tier: "Basic",
-            price: "PKR 59,999",
-            featured: false,
-            items: ["01 Photographer", "01 Cinematographer", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Standard",
-            price: "PKR 79,999",
-            featured: true,
-            items: ["02 Photographers", "01 Cinematographer", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Premium",
-            price: "PKR 119,999",
-            featured: false,
-            items: ["02 Photographers", "02 Cinematographers", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          }
-        ]
-      },
-      "3": {
-        label: "Three Day Package",
-        with: [
-          {
-            tier: "Basic",
-            price: "PKR 135,000",
-            featured: false,
-            items: ["01 Photographer", "01 Cinematographer", "01 Digital Album", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Standard",
-            price: "PKR 165,000",
-            featured: true,
-            items: ["02 Photographers", "01 Cinematographer", "01 Digital Album", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Premium",
-            price: "PKR 255,000",
-            featured: false,
-            items: ["02 Photographers", "02 Cinematographers", "02 Digital Albums", "01 Cinematic Promo", "01 Full Length Video", "Free Outdoor Shoot Offer"]
-          }
-        ],
-        without: [
-          {
-            tier: "Basic",
-            price: "PKR 89,999",
-            featured: false,
-            items: ["01 Photographer", "01 Cinematographer", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Standard",
-            price: "PKR 119,999",
-            featured: true,
-            items: ["02 Photographers", "01 Cinematographer", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          },
-          {
-            tier: "Premium",
-            price: "PKR 179,999",
-            featured: false,
-            items: ["02 Photographers", "02 Cinematographers", "01 Cinematic Promo", "01 Full Length Video", "High-Res Edited Digital Files", "Free Outdoor Shoot Offer"]
-          }
-        ]
-      }
-    };
-
-    let selectedDay = "1";
-    let includeAlbum = true;
-
-    function renderOfficialPackages() {
-      const grid = document.getElementById('official-packages-grid');
-      const dayGroup = packagesCatalog[selectedDay];
-      const plans = includeAlbum ? dayGroup.with : dayGroup.without;
-      const albumTag = includeAlbum ? "With Digital Album" : "Without Album";
-
-      grid.innerHTML = plans.map(plan => {
-        const waMsg = encodeURIComponent(`Assalam-o-Alaikum Saqib!
-
-I want to book the *${dayGroup.label} - ${plan.tier}* (${albumTag}) at *${plan.price}* with the Free Outdoor Shoot offer (2026–2027). Please share date availability!`);
-        if (plan.featured) {
-          return `
-            <div class="bg-obsidian text-ivory border border-gold/50 p-8 sm:p-10 flex flex-col justify-between shadow-2xl relative">
-              <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gold text-obsidian text-[10px] font-bold tracking-[0.22em] uppercase px-4 py-1">Most Popular</span>
-              <div>
-                <p class="text-[10px] tracking-[0.28em] uppercase text-gold font-medium mb-2">${dayGroup.label} &bull; ${albumTag}</p>
-                <h3 class="font-serif text-3xl text-white mb-2">${plan.tier}</h3>
-                <p class="font-serif text-4xl italic text-gold mb-6">${plan.price}</p>
-                <ul class="space-y-3 text-xs sm:text-sm text-white/90 border-t border-white/15 pt-6 mb-8">
-                  ${plan.items.map(item => `<li>&bull; ${item}</li>`).join('')}
-                </ul>
-              </div>
-              <a href="https://wa.me/923703288355?text=${waMsg}" target="_blank" rel="noopener"
-                 class="w-full block text-center py-4 bg-gold text-obsidian hover:bg-white text-[11px] tracking-[0.22em] uppercase font-semibold transition">
-                Book ${plan.tier} on WhatsApp
-              </a>
-            </div>
-          `;
-        }
-        return `
-          <div class="bg-linen/80 border border-taupe p-8 sm:p-10 flex flex-col justify-between">
-            <div>
-              <p class="text-[10px] tracking-[0.28em] uppercase text-goldDark font-medium mb-2">${dayGroup.label} &bull; ${albumTag}</p>
-              <h3 class="font-serif text-3xl text-obsidian mb-2">${plan.tier}</h3>
-              <p class="font-serif text-4xl italic text-goldDark mb-6">${plan.price}</p>
-              <ul class="space-y-3 text-xs sm:text-sm text-charcoal border-t border-taupe pt-6 mb-8">
-                ${plan.items.map(item => `<li>&bull; ${item}</li>`).join('')}
-              </ul>
-            </div>
-            <a href="https://wa.me/923703288355?text=${waMsg}" target="_blank" rel="noopener"
-               class="w-full block text-center py-3.5 border border-obsidian text-obsidian hover:bg-obsidian hover:text-ivory text-[11px] tracking-[0.22em] uppercase font-medium transition">
-              Book ${plan.tier} on WhatsApp
-            </a>
-          </div>
-        `;
-      }).join('');
-    }
-
-    document.querySelectorAll('.day-tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.day-tab').forEach(b => {
-          b.classList.remove('bg-obsidian', 'text-ivory');
-          b.classList.add('text-obsidian');
-        });
-        btn.classList.add('bg-obsidian', 'text-ivory');
-        btn.classList.remove('text-obsidian');
-        selectedDay = btn.getAttribute('data-day');
-        renderOfficialPackages();
-      });
-    });
-
-    function setAlbumMode(withAlb) {
-      includeAlbum = withAlb;
-      const btnWith = document.getElementById('btn-with-album');
-      const btnWithout = document.getElementById('btn-without-album');
-      if (withAlb) {
-        btnWith.className = 'px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-semibold bg-gold text-obsidian transition';
-        btnWithout.className = 'px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-medium text-charcoal hover:text-obsidian transition';
-      } else {
-        btnWithout.className = 'px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-semibold bg-gold text-obsidian transition';
-        btnWith.className = 'px-4 py-1.5 text-[10px] tracking-[0.22em] uppercase font-medium text-charcoal hover:text-obsidian transition';
-      }
-      renderOfficialPackages();
-    }
-
-    renderOfficialPackages();
-
-    function updateExactEstimator() {
-      const d = document.getElementById('est-days').value;
-      const t = document.getElementById('est-tier').value;
-      const a = document.getElementById('est-album').value;
-      const tierIdx = t === 'basic' ? 0 : (t === 'standard' ? 1 : 2);
-      const plan = packagesCatalog[d][a][tierIdx];
-      document.getElementById('est-price').textContent = plan.price;
-      document.getElementById('est-deliverables').innerHTML = `<strong>Includes:</strong> ${plan.items.join(' &bull; ')}`;
-    }
-    updateExactEstimator();
-
-    function sendExactPackageWhatsApp() {
-      const d = document.getElementById('est-days').value;
-      const t = document.getElementById('est-tier').value;
-      const a = document.getElementById('est-album').value;
-      const tierIdx = t === 'basic' ? 0 : (t === 'standard' ? 1 : 2);
-      const dayLabel = packagesCatalog[d].label;
-      const plan = packagesCatalog[d][a][tierIdx];
-      const albLabel = a === 'with' ? 'With Digital Album' : 'Without Album';
-      const msg = encodeURIComponent(`Assalam-o-Alaikum Saqib!
-
-*Package Selection (shootsbysaqib.com)*
-• *Package:* ${dayLabel} - ${plan.tier}
-• *Option:* ${albLabel}
-• *Rate:* ${plan.price}
-• *Offer:* Free Outdoor Shoot (2026–2027)
-
-Please share availability for our wedding dates!`);
-      window.open(`https://wa.me/923703288355?text=${msg}`, '_blank');
-    }
-
-    const coupleFolders = [
-      { id: 'usama-fatima', tab: 'Usama & Fatima', title: 'Usama & Fatima', candidates: ['Usama1', 'Usama2', 'Usama3', 'Usama4', 'Usama5'] },
-      { id: 'fasih-malaika', tab: 'Fasih & Malaika', title: 'Fasih & Malaika', candidates: ['Fasih1', 'Fasih2', 'Fasih3', 'Fasih4', 'Fasih5'] },
-      { id: 'ayesha-taha', tab: 'Ayesha & Taha', title: 'Ayesha & Taha', candidates: ['taha1', 'taha2', 'taha3', 'taha4', 'taha5'] },
-      { id: 'zohaib-aliza', tab: 'Zohaib & Aliza', title: 'Zohaib & Aliza', candidates: ['zohaib1', 'zohaib2', 'zohaib3', 'zohaib4', 'zohaib5'] },
-      { id: 'hadi-maryam', tab: 'Hadi & Maryam', title: 'Hadi & Maryam', candidates: ['hadi1', 'hadi2', 'hadi3', 'hadi4', 'hadi5'] }
-    ];
-
-    const photoExts = ['jpeg', 'jpg', 'png', 'webp'];
-
-    let activeCoupleId = 'usama-fatima';
-    let currentFilteredList = [];
-    let currentLightboxIndex = 0;
-
-    function getActiveCouple() {
-      return coupleFolders.find(c => c.id === activeCoupleId) || coupleFolders[0];
-    }
-
-    function buildFlatPhotoUrl(baseName, ext) {
-      return `${encodeURI(baseName)}.${ext}`;
-    }
-
-    function handleFlatPhotoError(imgEl, baseName, extIndex) {
-      const nextIndex = extIndex + 1;
-      if (nextIndex < photoExts.length) {
-        const nextExt = photoExts[nextIndex];
-        imgEl.setAttribute('data-ext-index', String(nextIndex));
-        imgEl.src = buildFlatPhotoUrl(baseName, nextExt);
-        const cardEl = imgEl.closest('.editorial-card');
-        if (cardEl) {
-          cardEl.setAttribute('data-current-src', imgEl.src);
-          const statusEl = cardEl.querySelector('.slot-status');
-          if (statusEl) statusEl.textContent = `${baseName}.${nextExt}`;
-        }
-        return;
-      }
-
-      if (!imgEl.getAttribute('data-fallback-done')) {
-        imgEl.setAttribute('data-fallback-done', '1');
-        imgEl.src = 'SBS.jpg';
-        const cardEl = imgEl.closest('.editorial-card');
-        if (cardEl) {
-          cardEl.setAttribute('data-current-src', 'SBS.jpg');
-          const statusEl = cardEl.querySelector('.slot-status');
-          if (statusEl) statusEl.textContent = `Missing ${baseName}.jpeg in deploy`;
-        }
-      }
-    }
-
-    function renderCoupleGallery() {
-      const couple = getActiveCouple();
-      document.getElementById('active-couple-folder-path').textContent = 'Root Folder: SBS/';
-      document.getElementById('active-couple-title').textContent = couple.title;
-
-      const photosGrid = document.getElementById('couple-photos-grid');
-      photosGrid.innerHTML = '';
-
-      couple.candidates.forEach((baseName, idx) => {
-        const initialExt = photoExts[0];
-        const initialSrc = buildFlatPhotoUrl(baseName, initialExt);
-        const card = document.createElement('div');
-        card.className = 'editorial-card group cursor-pointer flex flex-col';
-        card.setAttribute('data-current-src', initialSrc);
-        card.onclick = () => {
-          const allCards = Array.from(photosGrid.querySelectorAll('.editorial-card'));
-          const lightboxItems = allCards.map((cEl, i) => ({
-            src: cEl.getAttribute('data-current-src') || 'SBS.jpg',
-            couple: couple.title,
-            label: `Picture ${i + 1} of ${allCards.length}`
-          }));
-          openLightboxByIndex(idx, lightboxItems);
-        };
-        card.innerHTML = `
-          <div class="relative overflow-hidden bg-taupe/30 aspect-[4/5] mb-3 shadow-sm">
-            <img src="${initialSrc}" alt="${couple.title} Picture ${idx + 1}" data-ext-index="0"
-                 onerror="handleFlatPhotoError(this, '${baseName}', parseInt(this.getAttribute('data-ext-index') || '0', 10));"
-                 class="w-full h-full object-cover editorial-img" />
-            <div class="absolute inset-0 bg-obsidian/0 group-hover:bg-obsidian/20 transition duration-500"></div>
-          </div>
-          <div class="text-center space-y-0.5">
-            <p class="text-[10px] tracking-[0.25em] uppercase text-goldDark font-medium">${couple.title} &bull; Photo ${idx + 1}/5</p>
-            <p class="slot-status text-[11px] text-charcoal/75">${baseName}.${initialExt}</p>
-          </div>
-        `;
-        photosGrid.appendChild(card);
-      });
-    }
-
-    document.querySelectorAll('.couple-tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.couple-tab').forEach(b => {
-          b.classList.remove('bg-obsidian', 'text-ivory');
-          b.classList.add('bg-ivory', 'text-charcoal');
-        });
-        btn.classList.remove('bg-ivory', 'text-charcoal');
-        btn.classList.add('bg-obsidian', 'text-ivory');
-        activeCoupleId = btn.getAttribute('data-couple');
-        renderCoupleGallery();
-      });
-    });
-
-    function openLightboxByIndex(idx, list) {
-      currentFilteredList = list;
-      currentLightboxIndex = idx;
-      updateLightbox();
-      document.getElementById('lightbox').classList.remove('hidden');
-    }
-
-    function updateLightbox() {
-      const item = currentFilteredList[currentLightboxIndex];
-      if (!item) return;
-      document.getElementById('lightbox-img').src = item.src;
-      document.getElementById('lightbox-caption').innerHTML = `${item.couple} &mdash; ${item.label} (${currentLightboxIndex + 1} / ${currentFilteredList.length})`;
-    }
-
-    function navigateLightbox(step) {
-      if (!currentFilteredList.length) return;
-      currentLightboxIndex = (currentLightboxIndex + step + currentFilteredList.length) % currentFilteredList.length;
-      updateLightbox();
-    }
-
-    function closeLightbox() {
-      document.getElementById('lightbox').classList.add('hidden');
-    }
-
-    renderCoupleGallery();
-
-    document.addEventListener('keydown', (e) => {
-      const lb = document.getElementById('lightbox');
-      if (lb.classList.contains('hidden')) return;
-      if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowRight') navigateLightbox(1);
-      if (e.key === 'ArrowLeft') navigateLightbox(-1);
-    });
-
-    document.getElementById('whatsapp-quote-form').addEventListener('submit', function(e) {
-      e.preventDefault();
-      const name = document.getElementById('clientName').value.trim();
-      const date = document.getElementById('eventDate').value;
-      const type = document.getElementById('eventType').value;
-      const area = document.getElementById('venueArea').value;
-
-      const message = `Assalam-o-Alaikum Saqib!%0A%0A*2026–2027 Wedding Inquiry (shootsbysaqib.com)*%0A• *Name:* ${encodeURIComponent(name)}%0A• *Event Date:* ${encodeURIComponent(date)}%0A• *Package:* ${encodeURIComponent(type)}%0A• *Venue/Area:* ${encodeURIComponent(area)}%0A• *Offer:* Free Outdoor Shoot%0A%0APlease share availability and details.`;
-      window.open(`https://wa.me/923703288355?text=${message}`, '_blank');
-    });
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-    async function loadCmsData() {
-      try {
-        const res = await fetch('data/site-data.json?v=' + Date.now(), { cache: 'no-store' });
-        if (!res.ok) return;
-        const data = await res.json();
-
-        if (data.hero) {
-          const heroTitle = document.querySelector('h1.font-serif');
-          const heroSub = heroTitle ? heroTitle.nextElementSibling : null;
-          if (heroTitle && data.hero.headline) heroTitle.textContent = data.hero.headline;
-          if (heroSub && data.hero.subtitle) heroSub.textContent = data.hero.subtitle;
-        }
-
-        if (data.social) {
-          if (data.social.instagram) {
-            document.querySelectorAll('a[href*="instagram.com"]').forEach(a => a.href = data.social.instagram);
-          }
-          if (data.social.facebook) {
-            document.querySelectorAll('a[href*="facebook.com"]').forEach(a => a.href = data.social.facebook);
-          }
-        }
-
-        if (data.packages) {
-          Object.assign(packagesCatalog, data.packages);
-          renderOfficialPackages();
-          updateExactEstimator();
-        }
-
-        if (Array.isArray(data.couples) && data.couples.length > 0) {
-          coupleFolders.length = 0;
-          data.couples.forEach(c => {
-            coupleFolders.push({
-              id: c.id || c.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-              tab: c.tab || c.title,
-              title: c.title,
-              photos: Array.isArray(c.photos) ? c.photos : [],
-              candidates: Array.isArray(c.candidates) ? c.candidates : []
-            });
-          });
-
-          const tabsContainer = document.getElementById('couple-folder-tabs');
-          if (tabsContainer) {
-            tabsContainer.innerHTML = coupleFolders.map((c, index) => `
-              <button type="button" data-couple="${c.id}" class="couple-tab ${index === 0 ? 'active bg-obsidian text-ivory' : 'bg-ivory text-charcoal border border-taupe hover:border-obsidian'} px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase transition">${c.tab}</button>
-            `).join('');
-
-            tabsContainer.querySelectorAll('.couple-tab').forEach(btn => {
-              btn.addEventListener('click', () => {
-                tabsContainer.querySelectorAll('.couple-tab').forEach(b => {
-                  b.classList.remove('bg-obsidian', 'text-ivory');
-                  b.classList.add('bg-ivory', 'text-charcoal');
-                });
-                btn.classList.remove('bg-ivory', 'text-charcoal');
-                btn.classList.add('bg-obsidian', 'text-ivory');
-                activeCoupleId = btn.getAttribute('data-couple');
-                renderCoupleGallery();
-              });
-            });
-          }
-
-          activeCoupleId = coupleFolders[0].id;
-          renderCoupleGallery();
-        }
-      } catch (err) {
-        // Fallback silently to built-in SBS folder files
-      }
-    }
-
-    const _origRenderCoupleGallery = renderCoupleGallery;
-    renderCoupleGallery = function() {
-      const couple = getActiveCouple();
-      if (couple && Array.isArray(couple.photos) && couple.photos.length > 0) {
-        document.getElementById('active-couple-folder-path').textContent = 'Gallery Collection';
-        document.getElementById('active-couple-title').textContent = couple.title;
-        const subEl = document.getElementById('active-couple-sub');
-        if (subEl) subEl.textContent = `${couple.photos.length} Couple Photos`;
-
-        const photosGrid = document.getElementById('couple-photos-grid');
-        photosGrid.innerHTML = '';
-
-        couple.photos.forEach((photoEntry, idx) => {
-          const src = typeof photoEntry === 'string' ? photoEntry : (photoEntry.image || 'SBS.jpg');
-          const caption = typeof photoEntry === 'object' && photoEntry.caption ? photoEntry.caption : src.split('/').pop();
-          const card = document.createElement('div');
-          card.className = 'editorial-card group cursor-pointer flex flex-col';
-          card.setAttribute('data-current-src', src);
-          card.onclick = () => {
-            const allCards = Array.from(photosGrid.querySelectorAll('.editorial-card'));
-            const lightboxItems = allCards.map((cEl, i) => ({
-              src: cEl.getAttribute('data-current-src') || 'SBS.jpg',
-              couple: couple.title,
-              label: `Picture ${i + 1} of ${allCards.length}`
-            }));
-            openLightboxByIndex(idx, lightboxItems);
-          };
-          card.innerHTML = `
-            <div class="relative overflow-hidden bg-taupe/30 aspect-[4/5] mb-3 shadow-sm">
-              <img src="${src}" alt="${couple.title} Picture ${idx + 1}"
-                   onerror="this.onerror=null; this.src='SBS.jpg';"
-                   class="w-full h-full object-cover editorial-img" />
-              <div class="absolute inset-0 bg-obsidian/0 group-hover:bg-obsidian/20 transition duration-500"></div>
-            </div>
-            <div class="text-center space-y-0.5">
-              <p class="text-[10px] tracking-[0.25em] uppercase text-goldDark font-medium">${couple.title} &bull; Photo ${idx + 1}/${couple.photos.length}</p>
-              <p class="slot-status text-[11px] text-charcoal/75">${caption}</p>
-            </div>
-          `;
-          photosGrid.appendChild(card);
-        });
-        return;
-      }
-      _origRenderCoupleGallery();
-    };
-
-    loadCmsData();
-
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on('init', user => {
-        if (!user) {
-          window.netlifyIdentity.on('login', () => {
-            document.location.href = '/admin/';
-          });
-        }
-      });
-    }
-  </script>
-</body>
-</html>
+      <p class="text-[11px] tracking-[0.28
